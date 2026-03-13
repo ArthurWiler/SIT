@@ -1,0 +1,77 @@
+{
+  "name": "tvs-app",
+  "version": "2.1.4",
+  "description": "Sistema Integrado de Travessias",
+  "author": "Arthur Wiler",
+  "main": "main.js",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.4",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.1",
+    "multer": "^2.1.1",
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.40.0",
+    "pm2": "^6.0.14",
+    "uuid": "^13.0.0",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  },
+  "build": {
+    "appId": "com.cemig.sit",
+    "productName": "SIT",
+    "directories": {
+      "output": "dist",
+      "buildResources": "."
+    },
+    "files": [
+      "server.js",
+      "renderer.js",
+      "preload.js",
+      "test-network.js",
+      "setup-network.bat",
+      "download-browsers.js",
+      "ui/**/*",
+      "data/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "data",
+        "to": "data",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "ui",
+        "to": "ui",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "browsers",
+        "to": "browsers",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "SIT.ico",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "installerIcon": "SIT.ico",
+      "uninstallerIcon": "SIT.ico"
+    }
+  }
+}

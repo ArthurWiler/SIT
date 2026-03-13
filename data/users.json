@@ -1,0 +1,164 @@
+{
+  "users": {
+    "e261211": {
+      "matricula": "e261211",
+      "nome": "Arthur",
+      "email": "arthur.olivera@cemig.com.br",
+      "senha": "e261211",
+      "perfil": "admin",
+      "primeiroAcesso": false,
+      "dataCriacao": "2026-01-29T10:10:00.000Z",
+      "ultimoAcesso": "2026-02-11T12:24:49.933Z"
+    },
+    "C060291": {
+      "matricula": "C060291",
+      "nome": "Júlio César da Silva",
+      "email": "julio.crsilva@cemig.com.br",
+      "senha": "Abc@123",
+      "perfil": "tecnico",
+      "primeiroAcesso": false,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T18:58:32.124Z"
+    },
+    "E269926": {
+      "matricula": "E269926",
+      "nome": "",
+      "email": "",
+      "senha": "123",
+      "perfil": "tecnico",
+      "primeiroAcesso": true,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+    },
+    "E267920": {
+      "matricula": "E267920",
+      "nome": "",
+      "email": "",
+      "senha": "123",
+      "perfil": "tecnico",
+      "primeiroAcesso": true,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+    },
+    "E268290": {
+      "matricula": "E268290",
+      "nome": "",
+      "email": "",
+      "senha": "123",
+      "perfil": "tecnico",
+      "primeiroAcesso": true,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+    },
+    "E270056": {
+      "matricula": "E270056",
+      "nome": "",
+      "email": "",
+      "senha": "123",
+      "perfil": "tecnico",
+      "primeiroAcesso": true,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+    },
+    "E269939": {
+      "matricula": "E269939",
+      "nome": "",
+      "email": "",
+      "senha": "123",
+      "perfil": "tecnico",
+      "primeiroAcesso": true,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+    },
+    "E269936": {
+      "matricula": "E269936",
+      "nome": "",
+      "email": "",
+      "senha": "123",
+      "perfil": "tecnico",
+      "primeiroAcesso": true,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+    },
+    "E269942": {
+      "matricula": "E269942",
+      "nome": "",
+      "email": "",
+      "senha": "123",
+      "perfil": "tecnico",
+      "primeiroAcesso": true,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+    },
+    "C058552": {
+      "matricula": "C058552",
+      "nome": "Heloisa de Sousa Vieira",
+      "email": "heloisa.vieira@cemig.com.br",
+      "senha": "$2a$10$noD6LRRq7PX8U2s2VS7Nmud2EatQbB6yqhLmCJ4tkClvYe83LU9x.",
+      "perfil": "tecnico",
+      "primeiroAcesso": false,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-03-09T12:36:05.139Z"
+    },
+    "C059104": {
+      "matricula": "C059104",
+      "nome": "Henrique Jardim Villefort",
+      "email": "henrique.villefort@cemig.com.br",
+      "senha": "596321sIt",
+      "perfil": "coordenador",
+      "primeiroAcesso": false,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T18:58:35.090Z"
+    },
+    "C054741": {
+      "matricula": "C054741",
+      "nome": "Vanessa Andrade",
+      "email": "vdcoelho@cemig.com.br",
+      "senha": "$2a$10$qObPIMPBsBY8OmaQlr/ts.akocCfbZYUiUnJAvW1MvFK51fUvlG26",
+      "perfil": "coordenador",
+      "primeiroAcesso": false,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-03-09T11:56:00.389Z"
+    },
+    "C057840": {
+      "matricula": "C057840",
+      "nome": "Lincon",
+      "email": "lincon.costa@cemig.com.br",
+      "senha": "456123",
+      "perfil": "tecnico",
+      "primeiroAcesso": false,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T19:01:17.847Z"
+    },
+    "C060305": {
+      "matricula": "C060305",
+      "nome": "Matheus",
+      "email": "matheus.felipe@cemig.com.br",
+      "senha": "2357111317zXc://",
+      "perfil": "tecnico",
+      "primeiroAcesso": false,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-01-29T18:57:41.235Z"
+    },
+    "C060182": {
+      "matricula": "C060182",
+      "nome": "",
+      "email": "",
+      "senha": "123",
+      "perfil": "tecnico",
+      "primeiroAcesso": true,
+      "dataCriacao": "2026-01-29T10:05:00.000Z",
+      "ultimoAcesso": "2026-01-29T15:00:00.000Z"
+    },
+    "C055430": {
+      "matricula": "C055430",
+      "nome": "",
+      "email": "",
+      "senha": "123",
+      "perfil": "coordenador",
+      "primeiroAcesso": true,
+      "dataCriacao": "2026-01-29T10:05:00.000Z",
+      "ultimoAcesso": "2026-01-29T15:00:00.000Z"
+    }
+  }
+}

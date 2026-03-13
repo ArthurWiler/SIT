@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debug - Sistema de Autenticação</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      color: #0B5D1E;
+      margin-bottom: 10px;
+    }
+
+    .timestamp {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+
+    .section {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .section h2 {
+      color: #0B5D1E;
+      font-size: 18px;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #0B5D1E;
+      padding-bottom: 8px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .info-label {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .info-value {
+      color: #666;
+      font-family: 'Courier New', monospace;
+    }
+
+    .users-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    .users-table th,
+    .users-table td {
+      padding: 10px;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+
+    .users-table th {
+      background: #f8f8f8;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .users-table td {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .badge-success {
+      background: #d4edda;
+      color: #155724;
+    }
+
+    .badge-danger {
+      background: #f8d7da;
+      color: #721c24;
+    }
+
+    .badge-warning {
+      background: #fff3cd;
+      color: #856404;
+    }
+
+    .badge-info {
+      background: #d1ecf1;
+      color: #0c5460;
+    }
+
+    .logs-container {
+      background: #1e1e2e;
+      color: #e0e0e0;
+      padding: 15px;
+      border-radius: 6px;
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      line-height: 1.6;
+      max-height: 500px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+
+    .logs-container::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    .logs-container::-webkit-scrollbar-track {
+      background: #2a2a3a;
+    }
+
+    .logs-container::-webkit-scrollbar-thumb {
+      background: #555;
+      border-radius: 4px;
+    }
+
+    .error {
+      background: #fee;
+      color: #c00;
+      padding: 15px;
+      border-radius: 6px;
+      border-left: 4px solid #c00;
+    }
+
+    .loading {
+      text-align: center;
+      padding: 40px;
+      color: #666;
+    }
+
+    .refresh-btn {
+      background: #0B5D1E;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .refresh-btn:hover {
+      background: #094A17;
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 8px;
+    }
+
+    .status-dot.green { background: #28a745; }
+    .status-dot.red { background: #dc3545; }
+    .status-dot.yellow { background: #ffc107; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔍 Debug - Sistema de Autenticação</h1>
+    <div class="timestamp" id="timestamp">Carregando...</div>
+
+    <button class="refresh-btn" onclick="loadDebugInfo()">🔄 Atualizar</button>
+
+    <div id="content" class="loading">
+      <p>Carregando informações de debug...</p>
+    </div>
+  </div>
+
+  <script>
+    async function loadDebugInfo() {
+      const content = document.getElementById('content');
+      const timestampEl = document.getElementById('timestamp');
+      
+      try {
+        content.innerHTML = '<div class="loading"><p>Carregando...</p></div>';
+        
+        const response = await fetch('http://localhost:3000/api/auth/debug');
+        const data = await response.json();
+        
+        if (!data.success) {
+          throw new Error(data.error || 'Erro desconhecido');
+        }
+
+        timestampEl.textContent = `Última atualização: ${new Date(data.timestamp).toLocaleString('pt-BR')}`;
+        
+        let html = '';
+
+        // Seção: Ambiente
+        html += `
+          <div class="section">
+            <h2>🌍 Ambiente</h2>
+            <div class="info-grid">
+              <div class="info-label">Modo:</div>
+              <div class="info-value">
+                <span class="status-dot ${data.debug.environment.isProduction ? 'red' : 'green'}"></span>
+                ${data.debug.environment.isProduction ? 'PRODUÇÃO' : 'DESENVOLVIMENTO'}
+              </div>
+              <div class="info-label">NODE_ENV:</div>
+              <div class="info-value">${data.debug.environment.nodeEnv || '(não definido)'}</div>
+              <div class="info-label">SERVER_ENV:</div>
+              <div class="info-value">${data.debug.environment.serverEnv || '(não definido)'}</div>
+            </div>
+          </div>
+        `;
+
+        // Seção: Caminhos
+        html += `
+          <div class="section">
+            <h2>📁 Caminhos</h2>
+            <div class="info-grid">
+              <div class="info-label">Data Dir:</div>
+              <div class="info-value">${data.debug.paths.dataDir}</div>
+              <div class="info-label">users.json:</div>
+              <div class="info-value">${data.debug.paths.usersJson}</div>
+              <div class="info-label">auth-debug.log:</div>
+              <div class="info-value">${data.debug.paths.authLogFile}</div>
+              <div class="info-label">Rede (produção):</div>
+              <div class="info-value">${data.debug.paths.networkPath}</div>
+            </div>
+          </div>
+        `;
+
+        // Seção: Arquivo users.json
+        html += `
+          <div class="section">
+            <h2>📄 Arquivo users.json</h2>
+            <div class="info-grid">
+              <div class="info-label">Existe:</div>
+              <div class="info-value">
+                <span class="badge ${data.debug.usersFile.exists ? 'badge-success' : 'badge-danger'}">
+                  ${data.debug.usersFile.exists ? 'SIM' : 'NÃO'}
+                </span>
+              </div>
+              ${data.debug.usersFile.stats && !data.debug.usersFile.stats.error ? `
+                <div class="info-label">Tamanho:</div>
+                <div class="info-value">${data.debug.usersFile.stats.size} bytes</div>
+                <div class="info-label">Modificado:</div>
+                <div class="info-value">${new Date(data.debug.usersFile.stats.modified).toLocaleString('pt-BR')}</div>
+              ` : ''}
+            </div>
+          </div>
+        `;
+
+        // Seção: Usuários
+        html += `
+          <div class="section">
+            <h2>👥 Usuários Cadastrados (${data.debug.usersData.userCount})</h2>
+        `;
+
+        if (data.debug.usersData.userCount === 0) {
+          html += `<p style="color: #999; padding: 20px; text-align: center;">Nenhum usuário cadastrado</p>`;
+        } else {
+          html += `
+            <table class="users-table">
+              <thead>
+                <tr>
+                  <th>Matrícula</th>
+                  <th>Nome</th>
+                  <th>Email</th>
+                  <th>Perfil</th>
+                  <th>Senha</th>
+                  <th>Primeiro Acesso</th>
+                  <th>Último Acesso</th>
+                </tr>
+              </thead>
+              <tbody>
+          `;
+
+          data.debug.usersData.users.forEach(user => {
+            html += `
+              <tr>
+                <td><code>${user.matricula}</code> <small>(${user.matriculaType})</small></td>
+                <td>${user.nome}</td>
+                <td>${user.email}</td>
+                <td><span class="badge badge-info">${user.perfil}</span></td>
+                <td>
+                  ${user.temSenha 
+                    ? `<span class="badge badge-success">SIM (${user.senhaLength} chars)</span>` 
+                    : `<span class="badge badge-danger">NÃO</span>`
+                  }
+                </td>
+                <td>
+                  ${user.primeiroAcesso 
+                    ? `<span class="badge badge-warning">SIM</span>` 
+                    : `<span class="badge badge-success">NÃO</span>`
+                  }
+                </td>
+                <td>${user.ultimoAcesso ? new Date(user.ultimoAcesso).toLocaleString('pt-BR') : '—'}</td>
+              </tr>
+            `;
+          });
+
+          html += `
+              </tbody>
+            </table>
+          `;
+        }
+
+        html += `</div>`;
+
+        // Seção: Logs
+        html += `
+          <div class="section">
+            <h2>📋 Logs Recentes (últimas 100 linhas)</h2>
+            <div class="logs-container">${escapeHtml(data.debug.recentLogs || 'Nenhum log disponível')}</div>
+          </div>
+        `;
+
+        content.innerHTML = html;
+
+      } catch (error) {
+        console.error('Erro ao carregar debug:', error);
+        content.innerHTML = `
+          <div class="error">
+            <h3>❌ Erro ao carregar informações</h3>
+            <p>${error.message}</p>
+            <pre>${error.stack || ''}</pre>
+          </div>
+        `;
+        timestampEl.textContent = `Erro em: ${new Date().toLocaleString('pt-BR')}`;
+      }
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    // Carregar ao abrir a página
+    loadDebugInfo();
+
+    // Auto-refresh a cada 30 segundos
+    setInterval(loadDebugInfo, 30000);
+  </script>
+</body>
+</html>

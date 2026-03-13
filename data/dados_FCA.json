@@ -1,0 +1,2341 @@
+{
+  "dv": "FCA",
+  "processos": {
+    "2245": {
+      "processo": "-",
+      "data": "06/02/2026",
+      "situacao": "EM PAGAMENTO DE TAXA INICIAL",
+      "descricao": "PROJETO DE TRAVESSIA AÉREA DE REDE DE DISTRIBUIÇÃO RURAL TRIFÁSICA DE 13,8KV SOBRE A FERROVIA CENTRO ATLANTICA NO KM 446+385M, TRECHO ENTRE A ESTAÇÃO ANTERIOR: CANA VERDE - EKV (KM 440+221) E A ESTAÇÃO POSTERIOR: CAMPO BELO - ECB-D (KM 462+477), NO MUNICÍPIO DE CAMPO BELO-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2228": {
+      "processo": "2228.001/FCA/2026",
+      "data": "18/12/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2228/6eaa2c8db4534baeb7f0f453ad86adcd.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2228.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2228/756b9f695296440099e11ffa3a15835c.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2228FCA2026_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "40001491",
+      "Modalidade": ""
+    },
+    "2226": {
+      "processo": "-",
+      "data": "12/12/2025",
+      "situacao": "EM PAGAMENTO DE TAXA INICIAL",
+      "descricao": "",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2225": {
+      "processo": "2225.001/FCA/2025",
+      "data": "10/12/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia Aérea de Rede elétrica de distribuição Trifásica 13,8 kV sobre a ferrovia Centro Atlântica no Km 444+000m entre a Estação anterior Aramina - ZWA  (km 435+999) e Estação posterior Valefértil - ZVF (km 444+890), no município de Uberaba-MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.\nCódigo da travessia: FCA-3YU-ZVF-444,000.\n\nReanálise do processo 1970.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2222": {
+      "processo": "-",
+      "data": "03/12/2025",
+      "situacao": "EM PAGAMENTO DE TAXA INICIAL",
+      "descricao": "",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2215": {
+      "processo": "2215.001/FCA/2025",
+      "data": "11/11/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2215/7492e0d628c24467a18e210fc06a2503.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2215.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2215/703ba72e4cac4c65a2db023bc2e2083c.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2215FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "40001491",
+      "Modalidade": ""
+    },
+    "2214": {
+      "processo": "2214.001/FCA/2025",
+      "data": "10/11/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2214/da877d9ee07045289094b7e4a6c8d2af.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2214.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2214/7e223c0189b14781953eca1585225cb3.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2214FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "40001491",
+      "Modalidade": ""
+    },
+    "2213": {
+      "processo": "2213.001/FCA/2026",
+      "data": "06/11/2025",
+      "situacao": "EM ANÁLISE DA MINUTA DE CONTRATO",
+      "descricao": "Travessia de RDR 13,8 k, sobre a Ferrovia Centro atlântica no km 587+196 m Trecho entre a Buriti - ZBW (km 578+485m)  e a Estação Posterior Terminal Integrador de Uberaba - ZZB (km 589+598m), no Município de Uberlândia",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2211": {
+      "processo": "2211.001/FCA/2025",
+      "data": "21/10/2025",
+      "situacao": "EM ANÁLISE TÉCNICA",
+      "descricao": "",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2208": {
+      "processo": "2208.002/FCA/2025",
+      "data": "10/10/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de Travessia aérea de Rede elétrica de distribuição Urbana Trifásica 13,8 kV sobre a ferrovia Centro Atlântica no km 577 + 930 m, trecho entre a anterior Estação Arcos - EAO km 574+425m e posterior Estação Terminal CSN - ETS km 588+48m, no Município de Arcos/MG.\nCÓDIGO DA TRAVESSIA: FCA-3YU-ETS-577,930",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2208/b9784f10762149218fd5a7d8c8949b3a.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2208.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2208/ffafb95457194ba28bdeee59f89f23cc.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2208.001FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "NS",
+      "Modalidade": ""
+    },
+    "2202": {
+      "processo": "2202.001/FCA/2025",
+      "data": "03/10/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de travessia de RDR 13,8KV, sobre a Ferrovia Centro Atlântica no Km 285+835m. Trecho entre a Estação Anterior São Vicente de Minas – ESV (km:263+086m) e a Estação Posterior Minduri – EAN (km: 289+010m) no município de Minduri/MG.\nVLI-3YU-EAN-285,835",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2202/97332d537b2f47c6a522e4eee5136779.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2202.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2202/44e9d279577e4abc9b7f8c514b6a9a90.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2202FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Reprovada"
+        }
+      ],
+      "NS": "NS",
+      "Modalidade": ""
+    },
+    "2201": {
+      "processo": "2201.001/FCA/2025",
+      "data": "03/10/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de travessia de RDR 13,8KV, sobre a Ferrovia Centro Atlântica no Km 288+250m. Trecho entre a Estação Anterior São Vicente de Minas – ESV (km:263+086m) e a Estação Posterior Minduri – EAN (km: 289+010m) no município de Minduri/MG.\nVLI-3YU-EAN-288.250",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2201/8e3306edaecb406d8acb49bf9049cfd6.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2201.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2201/6c4b8e56755d4a3dadb59afc17d41caf.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2201FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Reprovada"
+        }
+      ],
+      "NS": "NS",
+      "Modalidade": ""
+    },
+    "2200": {
+      "processo": "2200.001/FCA/2025",
+      "data": "03/10/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de travessia de RDR 13,8KV, sobre a Ferrovia Centro Atlântica no Km 290+299m. Trecho entre a Estação Anterior Minduri – EAN (km 289+010) e a Estação Posterior Traituba – ETU (km 308+390), no município de Minduri- MG.\nVLI-3YU-EAN-290.299",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2200/7609432e93cf44229eb8f6c78def545a.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2200.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2200/0bdd6da640244374a10be0954112baea.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2200FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Reprovada"
+        }
+      ],
+      "NS": "NS",
+      "Modalidade": ""
+    },
+    "2199": {
+      "processo": "2199.001/FCA/2025",
+      "data": "03/10/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de travessia aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 571+972m, trecho entre a Estação Anterior: Eng. Roxo - E13 (km 555+400) e Estação Posterior: Arcos - EAO (km 574+425), no município de Arcos/MG.\nCódigo da Travessia: FCA-3YU-EAO-571.972",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2199/2aa9f9ebd4a240c393356b47c3d9dbf5.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2199.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2199/e31f526895144808bada430208f395d0.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2199FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "2000058047",
+      "Modalidade": ""
+    },
+    "2198": {
+      "processo": "2198.001/FCA/2025",
+      "data": "01/10/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de travessia de RDR 13,8KV, sobre a Ferrovia Centro Atlântica no Km 861+802. Trecho entre a Estação Anterior Tamanduapava - ETM (km: 841+000) e a Estação Posterior Araxá - EAX (km: 870+222), no município de Araxá - MG.\nFCA-3YU-EXA-861,802\nNS – 1127422743 e 1165700922",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2198/8849b39fceb84436b76eb9339aaa0ef4.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2198.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2198/5280a5f7169c425b91243e03ee94db87.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2198FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "NS",
+      "Modalidade": ""
+    },
+    "2197": {
+      "processo": "2197.002/FCA/2025",
+      "data": "01/10/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de travessia de RDR 13,8KV, sobre a Ferrovia Centro Atlântica no Km 861+802. Trecho entre a Estação Anterior Tamanduapava - ETM (km: 841+000) e a Estação Posterior Araxá - EAX (km: 870+222), no município de Araxá - MG.\nFCA-3YU-EXA-861,802\nNS – 1127422743 e 1165700922",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2197/aa7a6a4f5cae4a608530f512fa4e1b2b.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2197.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2197/fa14b8edc99f4650b2b955f5cd56983b.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2197.001FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "NS",
+      "Modalidade": ""
+    },
+    "2189": {
+      "processo": "2189.001/FCA/2025",
+      "data": "24/09/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de Travessia de Rede de Distribuição Aérea sobre a Ferrovia Centro Atlântica – FCA, no Km 680+065m, Trecho entre a Estação Anterior Prudente de Moraes – EPM (Km 672+000m) e a Estação Posterior Sete Lagoas – ESL (Km 684+335m), no município de Sete Lagoas - MG.\nFCA-3YU-ESL-680,065\nNS - 1188349076",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2189/553c2836e8654e83a6baafdb81bd4c07.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2189.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2189/1ae207518a8f467ab739aeaef5b6eebe.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2189FCA2025_Meio_Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1188349076",
+      "Modalidade": ""
+    },
+    "2188": {
+      "processo": "2188.001/FCA/2025",
+      "data": "23/09/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Projeto de travessia de rede elétrica de distribuição em 13,8kV sobre FERROVIA CENTRO ATLÂNTICA no Km 572+670m, entre a Estação Anterior: Eng. Roxo - E13 (km 555+400) e Estação Posterior: Arcos - EAO (km 574+425) no município de Arcos/MG.\nFCA-3YU-EAO-572,670",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2188/83a6c065a10e469ebf14fb85e545972d.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2188.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2188/8f85a12eeb3d450a988347faf414db50.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2188FCA2025_Meio_Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "2000058047",
+      "Modalidade": ""
+    },
+    "2187": {
+      "processo": "2187.001/FCA/2025",
+      "data": "23/09/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2187/6fd479b7d0784e15ad3f5420f22b456c.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2187.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2187/87bc9fdb7d2e4ba4973dfda4e44906a9.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2187FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Reprovada"
+        }
+      ],
+      "NS": "2000047559",
+      "Modalidade": ""
+    },
+    "2185": {
+      "processo": "2185.001/FCA/2025",
+      "data": "18/09/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Travessia de rede de distribuição aérea trifásica rural em 13,8kV sobre a FERROVIA CENTRO ATLÂNTICA (FCA-3YU-ETR-458,585) no Km 458+585m, entre a Estação Anterior: TARTÁRIA - ETR (km 456+450) e Estação Posterior: OLIVEIRA - EOL (km 486+470), no município de Santo Antônio do Amparo-MG.",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2185/85dd017c3703416d8031516b8b758938.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2185.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2185/220b7d8d2b74485a8e02029b05a05795.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2185FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1192349258",
+      "Modalidade": ""
+    },
+    "2175": {
+      "processo": "2175.002/FCA/2025",
+      "data": "10/09/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "PROJETO DE IMPLANTAÇÃO DE TRAVESSIA P/ ATENDER À REDE AÉREA DE DISTRIBUIÇÃO DE ENERGIA ELÉTRICA EM 13,8KV SOBRE A FCA,KM 548+799 , ENTRE A ESTAÇÃO ANTERIOR: FORMIGA -EFG (KM 544+044) E ESTAÇÃO POSTERIOR: ENG ROXO-E13 (KM 555+400) NO MUNICIPIO DE FORMIGA.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2173": {
+      "processo": "2173.001/FCA/2025",
+      "data": "03/09/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de travessia de RDU 13,8KV, sobre a Ferrovia Centro Atlântica no Km 241+895m, trecho entre Estação Anterior: ARANTINA - EAT (Km 217+090m) e Estação Posterior: ANDRELÂNDIA - ELN (Km 242+267m) no município de Andrelândia - MG.\nFCA-3YU-ELN-241,895",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2173/cf04f2ae349e4f2dbca0ebfca7146100.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2173.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2173/d332ff9b552d40d78a8716cd1071c327.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2173FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "2000069959",
+      "Modalidade": ""
+    },
+    "2170": {
+      "processo": "2170.001/FCA/2025",
+      "data": "02/09/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de travessia de RDR 13,8KV, sobre a Ferrovia Centro Atlântica no km 388+225m. Trecho entre a Estação Anterior ENG. BHERING - EEB (km 387+724) e a Estação Posterior LAVRAS - ELS (km 392+828), no município de Lavras-MG.",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2170/c6fc706df9ea43e69b6eb3ced7ac4dcb.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2170.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2170/8de9a8f74de0458ba76c5245b98b0616.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2170FCA2025_Meio_Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1174087602",
+      "Modalidade": ""
+    },
+    "2169": {
+      "processo": "2169.002/FCA/2025",
+      "data": "02/09/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solitação de travessia de RDU 13,8KV, sobre a Ferrovia Centro Atlântica no Km 861+813m, trecho entre Estação Anterior: Tamanduapava-ETM (km841+000m); Estação Posterior: Araxá-EAX (km 870+222m) no município de Araxá - MG.",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2169/9dcafa04ac2b446bbfa2d59ae5689feb.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2169.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2169/eaaab875d2524cbaa6063614dd135da9.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2169.001FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1133117446",
+      "Modalidade": ""
+    },
+    "2166": {
+      "processo": "2166/FCA/2025",
+      "data": "29/08/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia aérea de rede de distribuição rural trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica – FCA no km 925+505m, entre as estações de \nLassance-ELA (km 918+989m) e Várzea da Palma – EVZ (km 962+575m) no município de Lassance / MG, onde não foi constato a existência de pátio ferroviário no \nponto da travessia. O vão da travessia possui 70m e faz parte do projeto referente a NS 1223850261 que irá atender a Cemig Distribuição S. A. com uma Rede de Distribuição Aérea Rural trifásica no município de Lassance / MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "1223850261",
+      "Modalidade": ""
+    },
+    "2164": {
+      "processo": "2164.001/FCA/2025",
+      "data": "28/08/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Travessia de rede aérea trifásica rural de RDR 13,8KV, sobre a Ferrovia Centro Atlântica (FCA-3YU-EEB-388,880) no km 388+880m. Trecho entre a Estação Anterior ENG. BHERING - EEB (km 387+724) e a Estação Posterior MACAIA - EMW (km 405+704), no município de Lavras-MG.",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2164/d0daedd6aa594a9e8cccc7e08a3f051b.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2164.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2164/6e33e025d03943729faef0e3f5df829a.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2164FCA2025_Meio_Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1174087602",
+      "Modalidade": ""
+    },
+    "2161": {
+      "processo": "2161.002/FCA/2025",
+      "data": "21/08/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 570+495m, trecho entre a Estação Anterior: Eng. Roxo - E13 (km 555+400) e Estação Posterior: Arcos - EAO (km 574+425), no município de Arcos-MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2161/38f197baa1234e52a255a2a9e48d3651.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2161.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2161/cc9ad5a999474187bd91030c9de0e34d.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2161.001FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1143593461",
+      "Modalidade": ""
+    },
+    "2160": {
+      "processo": "2160.002/FCA/2025",
+      "data": "20/08/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Travessia de rede aérea trifásica rural de 13,8KV, sobre a Ferrovia Centro Atlântica (FCA-3YU-EAX-866,410) no km 866+410m. Trecho entre a Estação Anterior Tamanduapava - ETM (km 841+000) e a Estação Posterior Araxá - EAX (km 870+222), no município de Araxá - MG.",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2160/e8d5b63739c347fbb695e90114142f80.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2160.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2160/2733397f3fc047a4b7669fd7b44b8c2f.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2160.001FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1165728195",
+      "Modalidade": ""
+    },
+    "2159": {
+      "processo": "2159.002/FCA/2025",
+      "data": "20/08/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Travessia de rede aérea trifásica rural de 13,8KV, sobre a Ferrovia Centro Atlântica (FCA-3YU-EAX-865,090) no km 865+090m. Trecho entre a Estação Anterior Tamanduapava - ETM (km 841+000) e a Estação Posterior Araxá - EAX (km 870+222), no município de Araxá - MG.",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2159/ed59de38aed0457a80c9031c48d3b692.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2159.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2159/dadcd682886348759ef4bdeca9ddd789.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2159.001FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1165728195",
+      "Modalidade": ""
+    },
+    "2155": {
+      "processo": "2155.001/FCA/2025",
+      "data": "13/08/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Modificação de travessia aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 k sobre a Ferrovia Centro Atlântica - FCA, km 656 + 418m, trecho entre a Estação de Wilson Lobato - EWL (km 653+632m) e Estação Prudente de Morais - EPM (km 672+000m), no Município de Matozinhos/MG.\n\nProcesso anterior 2026 reprovado.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2153": {
+      "processo": "2153/FCA/2025",
+      "data": "07/08/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia de RDU 13,8KV, sobre a Ferrovia Centro Atlântica no km 648+855m. Trecho entre a Estação Anterior Abacaxis - EAW (km 641+151) e a Estação Posterior Bambuí - EBY (km 657+252), no município de Bambuí - MG. Codigo FCA-3YU-EAW-648,855- NS 1225241010.",
+      "emails": [],
+      "documentos": [],
+      "NS": "1225241010",
+      "Modalidade": ""
+    },
+    "2152": {
+      "processo": "2152.001/FCA/2025",
+      "data": "04/08/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de aprovação para a recapacitação/manutenção da Ocupação Transversal da LD1 e LD2 Montes Claros 2 - Montes Claros 5, 138kV sobre a Ferrovia Centro Atlântica/FCA 1125 + 055m\nMunicípio: Montes Claros/MG - Projeto: 31545-AVALICON-009\"c\"",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2152/1f66963f31d84bd0bfc5f82e024cd110.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - 0 2152.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2152/f7d85e4cacc14b06a76733e5bd9e1f63.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2152FCA2025_Meio_Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "31545avalicon009",
+      "Modalidade": ""
+    },
+    "2141": {
+      "processo": "-",
+      "data": "30/06/2025",
+      "situacao": "EM PAGAMENTO DE TAXA INICIAL",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à modificação de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 \nkV sobre a Ferrovia Centro Atlântica - FCA, Km 577+915m, trecho entre a Estação Anterior: Arcos - EAO km 574+425 e Estação Posterior: Terminal CSN - ETS km 588+048m, no município de Arcos-MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2140": {
+      "processo": "2140/FCA/2025",
+      "data": "24/06/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar à FCA os itens abaixo relativos ao projeto e a construção do vão Torre 35 a Torre 36 da LD Além Paraíba - Volta Grande (Mantiqueira), 138kV, apresentado no projeto de travessia nª 31169-AVALICON-014\"e\", da LD sobre a Ferrovia FCA no km 262 + 024m, entre as Estações Estação Fernando Lobo GFB (km: 254+355) e Estação Volta Grande GVG (km: 269+571), localizado no município de Volta Grande no estado de Minas Gerais.\nCÓDIGO DA TRAVESSIA: FCA-3YU-GVG-262,024",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2128": {
+      "processo": "2128/FCA/2025",
+      "data": "06/06/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "PROJETO DE MODIFICAÇÃO DA OCUPAÇÃO TRANSVERSAL DE REDE DE DISTRIBUIÇÃO DE ENERGIA ELÉTRICA AÉREA RURAL TRIFÁSICA 13,8kV SOBRE A FERROVIA CENTRO ATLÂNTICA NO km 1086+900m ENTRE AS ESTAÇÕES DE PIRES DE ALBUQUERQUE – EEA (km 1073+890m) E GLAUCILÂNDIA – EGL (km 1086+950m) NO MUNICÍPIO DE GLAUCILÂNDIA -MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2121": {
+      "processo": "2121.001/FCA/2025",
+      "data": "29/05/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Travessia de RDR 13,8KV, sobre a Ferrovia Centro Atlântica no Km 158+556m, trecho entre Estação Anterior: Falcão - EFL (Km\n148+585) Estação Posterior: Passa Vinte - EPV (Km 159+333), no município de Passa Vinte - MG",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2121/0d425ed8a3804fa28bd09bd8454a6249.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2121.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2121/6ec6bc3b9b45493994f14fc24686dec4.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2121FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Reprovada"
+        }
+      ],
+      "NS": "1192301396",
+      "Modalidade": ""
+    },
+    "2114": {
+      "processo": "2114/FCA/2025",
+      "data": "20/05/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "PROJETO DE OCUPAÇÃO TRANSVERSAL DE REDE DE DISTRIBUIÇÃODE ENERGIA ELÉTRICA AÉREA RURAL TRIFÁSICA 13,8kV SOBRE A FERROVIA CENTRO ATLÂNTICA \nNO km 1279+320m ENTRE AS ESTAÇÕES DE JANAÚBA-EJN (km 1262+760m) E TOCANDIRA-ETO (km 1287+840m) NO MUNICÍPIO DE PORTEIRINHA-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "2000042615",
+      "Modalidade": ""
+    },
+    "2113": {
+      "processo": "2113.001/FCA/2025",
+      "data": "16/05/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "PROJETO DE OCUPAÇÃO TRANSVERSAL DE REDE DE DISTRIBUIÇÃO DE ENERGIA ELÉTRICA AÉREA RURAL TRIFÁSICA 13,8kV SOBRE A FERROVIA CENTRO ATLÂNTICA NO km 969+105m ENTRE AS ESTAÇÕES DE VÁRZEA DA PALMA – EVZ (km 962+575m) E PIRAPORA – EPP (km 1005+094m) NO MUNICÍPIO DE VÁRZEA DA PALMA-MG.",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2113/aa1c74d1f34f430f9ce30ed18691834d.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2113.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2113/17d011fde97f43838a65498df7e73932.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2113FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1191814279",
+      "Modalidade": ""
+    },
+    "2106": {
+      "processo": "2106.001/FCA/2025",
+      "data": "23/04/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "TRAVESSIA DE REDE AÉREA TRIFÁSICA URBANA DE 13,8KV, no km 498+202m da Ferrovia (FCA-3YU-EMB-498,202), no trecho entre Estação Anterior Miguel Burnier (EMB) km 497+931m e Estação  Posterior Lafaiete Bandeira (ELB) km 501+165m, município Ouro Preto.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2093": {
+      "processo": "2093.003/FCA/2025",
+      "data": "20/02/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Solicitação de aprovação para a Instalação da Ocupação Transversal da LD Betim 6 - Igarapé 1, 138kV sobre a Ferrovia Centro Atlântica/FCA 847 + 695m\nMunicípio: Betim/MG - Projeto: 31390AVALICON013\"g\"",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2078": {
+      "processo": "2078.001/FCA/2025",
+      "data": "07/02/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Solicitação de Travessia Aérea de Rede de Distribuição Rural Monofásica de energia elétrica de 7,97 kV sobre a Ferrovia Centro Atlântica - FCA, Km 659+710m, trecho entre a Estação Anterior: Bambuí - EBY (km 657+252) e Estação Posterior: Matinha - EMD (km 667+120), no município de Bambuí - MG:\nCoordenada UTM: 396.096: 7.787.899 \nCódigo da Travessia: 3YU-EBY-659.710",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2077": {
+      "processo": "2077.001/FCA/2025",
+      "data": "07/02/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Solicitação de ocupação transversal aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 961+889m, entre as estações de Várzea da Palma – EVZ (km 962+575m) e Pirapora – EPP (km 1005+094m), município de Várzea da Palma/MG:\nCoord. UTM: 23k 528509:8054267\nFCA-3YU-EVZ-961,889",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2076": {
+      "processo": "2076.002/FCA/2025",
+      "data": "06/02/2025",
+      "situacao": "EM ANÁLISE TÉCNICA",
+      "descricao": "Solicitação de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 635+490m, trecho entre a Estação Anterior: Abacaxis - EAW (km 641+151) e Estação Posterior: Franklin Sampaio - EFP (km 626+274), no município de Bambuí - MG:\nCoordenada UTM: 410.807: 7.782.453 \nCódigo da Travessia: FCA-3YU-EAW-635.490",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2073": {
+      "processo": "2073.001/FCA/2025",
+      "data": "03/02/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Solicitação de ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 1086+900m, entre as estações de Pires de Albuquerque – EEA (km 1073+890m) e Glaucilândia – EGL (km 1086+950m), município de Glaucilândia/MG:\nCoord. UTM: 23k-638532:8136264\nFCA-3YU-EGL-1086,900",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2073/5213bad7da744da5ab79e4cbacd6ea75.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2073.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2073/b4ad9542697445459aedfbd913ad79e3.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2073FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "2000053007",
+      "Modalidade": ""
+    },
+    "2072": {
+      "processo": "2072.002/FCA/2025",
+      "data": "03/02/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Solicitação de construção de ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 1303+100m, entre as estações de Tocandira – ETO (km 1287+840m) e Pai Pedro – EYP (km 1306+020m), município de Pai Pedro /MG:\nCoord. UTM: 23L-706433:8280871\nFCA-3YU-EYP-1303,000",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2059": {
+      "processo": "2059.003/FCA/2025",
+      "data": "09/01/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "O objetivo dessa solicitação é apresentar a FCA os documentos relativos à modificação de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 \nkV sobre a Ferrovia Centro Atlântica - FCA, Km 677+644m, trecho entre a Estação Anterior: Santo Antônio do Monte – ESA (km 675+365) e Estação Posterior: Francisco \nBrás – EFB (km 688+278), no município de Santo Antônio do Monte- MG:\nCoordenada UTM: 470.033:7.779.147\nCódigo da Travessia: FCA-3YU-ESA-677.644",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2059/2f055aa1bd3b4e2d8d7a0c28db8ed96b.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 2 2059.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2059/41cba803cce44f75be11b0d598f04045.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2059.002FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "2000045322",
+      "Modalidade": ""
+    },
+    "2056": {
+      "processo": "2056.001/FCA/2025",
+      "data": "06/01/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Projeto de travessia aérea de rede de distribuição urbana trifásico de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km  564+945m, trecho entre a Estação Palestina – ZXJ (km 555+300) e Terminal Integrador de Uberaba – ZZB (km 589+598), no Município de Uberaba/MG:\nCoordenada: 22k  188266:7849797.\nFCA-3YU-ZXJ-564+945",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2056/e7db052fe21e429e8978d8de767a144b.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2056.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2056/91b998fa1f9f48909ceb462af121e08b.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2056FCA2024_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1193750340",
+      "Modalidade": ""
+    },
+    "2054": {
+      "processo": "2054.002/FCA/2025",
+      "data": "03/01/2025",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Construção de Travessia Aérea de Rede de Distribuição Rural Trifásico de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica – FCA no KM 498+167m, trecho entre a Estação Anterior Miguel Burnier (EMB) – km 497+931m e Estação Posterior Lafaiete Bandeira (ELB) – km 501+165m, no município de Ouro Preto – MG:\nFCA-3YU-EMB-498,167",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2054/defafad7e4964fe7b7c246fe800fc6ed.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2054.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2054/809fe11a5fdf4a7ba5086df15b7c567c.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2054.001FCA2025_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1172727425",
+      "Modalidade": ""
+    },
+    "2053": {
+      "processo": "2053.001/FCA/2025",
+      "data": "03/01/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Solicitação de autorização para construção de travessia aérea de rede de distribuição de energia elétrica de 13,8kV sobre a FCA: FCA-3YU-EAX-861+255",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2050": {
+      "processo": "2050.001/FCA/2025",
+      "data": "02/01/2025",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Solicitação de ocupação transversal aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 962+855m, entre as estações de Várzea da Palma – EVZ (km 962+575m) e Pirapora – EPP (km 1005+094m), município de Várzea da Palma/MG:\nCoord. UTM: 23k 528319:8055121\nFCA-3YU-EVZ-962,85",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2047": {
+      "processo": "2047.002/FCA/2025",
+      "data": "17/12/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse projeto é apresentar a FCA os itens abaixo relativos ao de manutenção/recapacitação do vão Torre 169 a Torre 170 da LD Arcos 1 - Pedra Do Indaiá 2, \n138kV existente desde 1967, referente ao projeto de travessia n° 31527-AVALICON-004\"e\", da LD sobre a Ferrovia FCA no km 571 + 358 m, entre as Estações Arcos - EAO (km 587 + 080 m) e Terminal De Eng. Roxo E13 (km 555 + 400m), localizado no município de Arcos no estado de Minas Gerais.\nCÓDIGO DA TRAVESSIA :FCA-3YU -EAO-571,358",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2045": {
+      "processo": "2045.002/FCA/2025",
+      "data": "12/12/2024",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Travessia de RDU 13,8KV, sobre a Ferrovia Centro Atlântica no Km 1058+000m. Trecho entre a Estação Anterior: Brejo Alegre – EBJ (km 1055+212) e Estação Posterior: Araguari – EAU (km 1066+109)no município de Araguari - MG. \nFCA-3YU-EBJ-1058,000",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2045/134a9471375c4890b6ec3e1c55fc2ba6.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2045.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2045/958f03a8d1d3425cac9e7a3a755162b4.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2045.001FCA2024_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "40001969",
+      "Modalidade": ""
+    },
+    "2044": {
+      "processo": "2044.002/FCA/2025",
+      "data": "10/12/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse processo é a construção do vão Torre 04 a Torre 05 da LD Patrocínio 1- Patrocínio 3, 138kV duplo com a LD Coromandel 2 -Patrocínio 1, 138kV, referente ao projeto de travessia n° 31562-MEDRAL\u0002009\"e\", da LD sobre a Ferrovia FCA no km 897 + 385m, entre as Estações Beija Flor EBA (KM: 884+739) e Patrocínio EPC (KM: 899+337), localizado no município de Patrocínio no estado de Minas Gerais: \nMUNICÍPIO DE PATROCÍNIO/MG \nCÓDIGO DA TRAVESSIA: FCA-3YU-EPC-897,385 C",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2042": {
+      "processo": "2042.001/FCA/2024",
+      "data": "05/12/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Projeto Modificação de Travessia Rede de Distribuição Aérea Rural trifásica 13,8kV, sobre a Ferrovia Centro Atlântica - FCA no Km 1041+490m, trecho entre Estação Anterior:José Bittencourt - EJT (km 1028+212) e Estação Posterior: Brejo Alegre - EBJ (km 1055+212) no município de Araguari - MG\n\nCoordenada 22k 810067:7922776\n\nFCA-3YU-EBJ-1041+490",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2039": {
+      "processo": "2039.002/FCA/2024",
+      "data": "02/12/2024",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Projeto de Travessia Rede de Distribuição Aérea Rural trifásica 13,8kV, sobre a Ferrovia Centro Atlântica FCA no Km 655+970m, trecho entre Estação Anterior:Abacaxis - EAW (km941+151) e Estação Posterior: Bambuí - EBY  (km 657+252)  no município de Bambuí - MG\n\nCoordenada 398095:7785612 \nFCA-3YU-EBY-655+970",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2039/80abc4faf1b54311a01256e22835fa67.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2039.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2039/3ab8b1926c2f4227913b4ebcaac183ae.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2039.001FCA2024_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1176765373",
+      "Modalidade": ""
+    },
+    "2038": {
+      "processo": "2038/FCA/2024",
+      "data": "29/11/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Trata-se sobre a construção de ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 1271+000m, entre as estações de Janaúba – EJN (km 1262+760m) e Tocandira - ETO (km 1287+840m), município de Nova Porteirinha /MG:\nCoord. UTM: 23L-686922:8260558\nFCA-3YU-EJN-1271,000",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2034": {
+      "processo": "2034/FCA/2024",
+      "data": "21/11/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Projeto de travessia aérea de rede de distribuição urbana trifásico de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km  581+747m, trecho entre a Estação Palestina – ZXJ (km 555+300) e Terminal Integrador de Uberaba – ZZB (km 589+598), no Município de Uberaba/MG:\nCoordenada: 22k  809319:7860273.\n FCA-3YU-ZZB-589,598\nTrata-se do processo analisado anteriormente no n° 1984",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2028": {
+      "processo": "2028/FCA/2024",
+      "data": "24/10/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "projeto de ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 881+160m, entre as estações de Corinto – ECO (km 852+175m) e Beltrão – E20 (km 894+289m), município de Corinto /MG:\nCoord. UTM: 23K 550217:7990298\nFCA-3YU-E20-881,16",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2027": {
+      "processo": "2027.003/FCA/2024",
+      "data": "15/10/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Modificação de travessia aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km 657 + 000m, trecho entre a Estação de Wilson Lobato - EWL (km 653+632m) e Estação Prudente de Morais - EPM (km 672+000m), no Município de Matozinhos/MG:\nCoordenada: 23k  595854:7836024.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2025": {
+      "processo": "2025.001/FCA/2024",
+      "data": "11/10/2024",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 866+400m, trecho entre a Estação Anterior: Tamanduapava – ETM (km 841+000) e Estação Posterior: Araxá – EAX (km 870+222), no município de Araxá - MG.\nCódigo da travessia: FCA-3YU-EAX-866,400",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2025/e023890ef01341b4a1ef938fdff63e98.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 0 2025.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório da Engenharia Telecomunicação*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2025/a2f43bb355e943a09a7fe3fa5d30345f.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "MA aprovado.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "1165728195",
+      "Modalidade": ""
+    },
+    "2017": {
+      "processo": "2017.002/FCA/2024",
+      "data": "02/10/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "TRAVESSIA AÉREA DE REDE DE DISTRIBUIÇÃO DE ENERGIA ELÉTRICA, EM 13,8kV, SOBRE A FERROVIA CENTRO ATLÂNTICA NO Km 869+305m ENTRE AS ESTAÇÕES Salitro - ESI (Km 865+050m) E Terminal de Patrocínio - ETP (Km 872+539m) - MUNICÍPIO DE Patrocínio\nCÓDIGO DA TRAVESSIA: FCA-3YU-ETP-869,305",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2014": {
+      "processo": "2014.002/FCA/2024",
+      "data": "13/09/2024",
+      "situacao": "EM REVISÃO DA DOCUMENTAÇÃO TÉCNICA",
+      "descricao": "TRAVESSIA AÉREA DE LINHA DE DISTRIBUIÇÃO DE ENERGIA ELÉTRICA, EM 69kV, SOBRE A FERROVIA CENTRO ATLÂNTICA NO KM 789+630M ENTRE AS ESTAÇÕES MASCARENHAS EMX (KM 769+741M) E CURVELO ECV (KM 797+297M) - MUNICÍPIO DE CURVELO\nCÓDIGO DA TRAVESSIA: FCA-3YU-ECV-789,630",
+      "emails": [],
+      "documentos": [
+        {
+          "relatorio": "Relatório da Engenharia Elétrica*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2014/36f544c931f94c7ea2abad35ab6f628c.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "Análise Técnica Elétrica - Reprovado 1 2014.pdf",
+          "avaliacao": "Reprovada"
+        },
+        {
+          "relatorio": "Relatório do Meio Ambiente*",
+          "arquivo_url": "https://travessias.vli-logistica.com.brhttps://azuprdtrasta001.blob.core.windows.net/documentos/prd/documentos/2014/7d94e447fbb44b2bba5e0c42018d6d25.pdf?sp=racwdli&st=2025-11-25T21:09:44Z&se=2028-11-26T05:24:44Z&sv=2024-11-04&sr=c&sig=wrT1ByhC3GBEWvusYkrat710gsS7rJGv6N3Mcb5MDZU%3D",
+          "arquivo_nome": "2014.001FCA2024_Meio Amb._CEMIG.pdf",
+          "avaliacao": "Validada"
+        }
+      ],
+      "NS": "40001969",
+      "Modalidade": ""
+    },
+    "2010": {
+      "processo": "2010.001/FCA/2024",
+      "data": "28/08/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Ocupação transversal existente aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 956+845m, entre as estações de Várzea da Palma – EVZ (km 962+575m) e Lassance – ELA (km 918+989m), município de Várzea da Palma/MG:\nCoord. UTM: 23k-531062:8049961\nFCA-3YU-EVZ-956,845",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2009": {
+      "processo": "2009.001/FCA/2024",
+      "data": "28/08/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 34,5 kV sobre a Ferrovia Centro Atlântica – FCA no Km 899+510m, entre as estações de\nAugusto de Lima – EAL (km 897+231m) e Buenópolis – EBL (km 929+276m), município de Augusto de Lima /MG:\nCoord. UTM: 23K-579255:7999134\nFCA-3YU-EAL-899,510",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2008": {
+      "processo": "2008/FCA/2024",
+      "data": "28/08/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 787+170m, entre as estações de\nMascarenhas – EMX (km 769+741) e Curvelo – ECV (km 797+297), município de Curvelo/MG:\nCoord. UTM: 23k-558543:7918576\nFCA-3YU-ECV-787,170",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2007": {
+      "processo": "2007/FCA/2024",
+      "data": "28/08/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 34,5 kV sobre a Ferrovia Centro Atlântica – FCA no Km 899+500m, entre as estações de\nAugusto de Lima – EAL (km 897+231m) e Buenópolis – EBL (km 929+276m), município de Augusto de Lima /MG:\nCoord. UTM: 23K-579246:7999129\nFCA-3YU-EAL-899,500",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2006": {
+      "processo": "2006/FCA/2024",
+      "data": "23/08/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 1214+619m, entre as estações de Orion – EON (km 1199+040m) e Messias Lopes – EEM (km 1220+050m) município de Capitão Enéas /MG.\nCoord. UTM: 23K-654863:8223428\nFCA-3YU-EEM-1214,619",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "2004": {
+      "processo": "2004.002/FCA/2024",
+      "data": "14/08/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Urbano Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 420+980m, trecho entre a Estação Anterior: Ribeirão Vermelho – ERV km: 401+893m e Estação Posterior Perdões– EPE km: 421+832m, no município de Perdões-MG.\nCoordenada UTM (23K): 491.507:7.667.320\nCódigo da Travessia: FCA-3YU-EPE-420.980",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1997": {
+      "processo": "1997.001/FCA/2024",
+      "data": "06/08/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Construção de ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 1129+395m:\nCoord. UTM: 23k 626032:8159541\nFCA-3YU-ENA-1129,395",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1995": {
+      "processo": "1995.001/FCA/2024",
+      "data": "31/07/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Modificação da ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 1086+249m.\nCoord. UTM: 23k-638375:8135817\nFCA-3YU-ELG-1086,249",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1994": {
+      "processo": "1994.001/FCA/2024",
+      "data": "11/07/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 1256+850m, entre as estações de Messias Lopes – EEM (km 1220+050m) e Janaúba – EJN (km 1262+760m), município de Janaúba/MG.\nCoord. UTM: 23L-679319:8248753\nFCA-3YU-EJN-1256,850",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1993": {
+      "processo": "1993.001/FCA/2024",
+      "data": "10/07/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 791+955m, entre as estações de\nMascarenhas – EMX (km 769+741) e Curvelo – ECV (km 797+297), município de Curvelo/MG.\nCoord. UTM: 23k-558390:7921673\nFCA-3YU-ECV-791,955",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1991": {
+      "processo": "1991.001/FCA/2024",
+      "data": "08/07/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Modificação da ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 875+150m, entre as estações de Corinto – ECO (km 852+175m) e Beltrão – E20 (km 894+289m), município de Corinto/MG. \nCoord. UTM: 23k-552316:7985702\nFCA-3YU-E20-875,150",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1982": {
+      "processo": "1982.001/FCA/2024",
+      "data": "17/05/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Solicitação de analise  ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 965+640m, entre as estações de Várzea da Palma – EVZ (km 962+575m) e Pirapora –EPP (km 1005+094m), município de Várzea da Palma/MG.\nCoord. UTM: 23k-527227:8057284\nFCA-3YU-EVZ-965,640",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1978": {
+      "processo": "1978.002/FCA/2024",
+      "data": "25/04/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica km 680+090m, Estação Anterior: Prudente de Morais – EPM (km 672+000) e Estação Posterior: Sete Lagoas – ESL (km 684+335), no município de Sete Lagoas/MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1977": {
+      "processo": "1977/FCA/2024",
+      "data": "24/04/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica Km 1061+507m, Estação Anterior: Brejo Alegre – EBJ (km 1055+212) e Estação Posterior: Araguari – EAU (km 1066+109), no município de Araguari /MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1975": {
+      "processo": "1975/FCA/2024",
+      "data": "18/04/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia de Rede de Distribuição Aérea Sobre Ferrovia Centro Atlântica – FCA, km 322+210 m, trecho entre a Estação Anterior Carrancas – EKA (km 321+190 m) e Estação posterior Paulo Freitas – EPF (km 339+912 m), no município de Carrancas, onde não foi constatado pátio ferroviário.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1974": {
+      "processo": "1974.002/FCA/2024",
+      "data": "17/04/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos ao projeto e a construção do vão Torre 28 a Torre 29 da LD Além Paraíba - Volta Grande (Mantiqueira), 138kV, apresentado no projeto de travessia n° 31169-AVALICON-012\"c\", da LD sobre a Ferrovia FCA no km 257 + 760m, entre as Estações Estação Fernando Lobo GFB (km: 254+355) e Estação Volta Grande GVG (km: 269+571), localizado nos municípios de Além Paraíba e Volta Grande no estado de Minas Gerais.\nCÓDIGO DA TRAVESSIA: FCA-3YU-GFB-257,760",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1973": {
+      "processo": "1973.002/FCA/2024",
+      "data": "16/04/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos ao projeto e a construção do vão Torre 33 a Torre 34 da LD Além Paraíba - Volta Grande (Mantiqueira), \n138kV, apresentado no projeto de travessia n° 31169-AVALICON-013\"c\", da LD sobre a Ferrovia FCA no km 260 + 185m, entre as Estações Estação Fernando Lobo GFB (km: 254+355) e Estação Volta Grande GVG (km: 269+571), localizado no município de Volta Grande no estado de Minas Gerais.\nCÓDIGO DA TRAVESSIA: FCA-3YU-GFB-260,185",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1972": {
+      "processo": "1972.002/FCA/2024",
+      "data": "16/04/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica Km 1044+662m, Estação Anterior: Batuíra – EBT (km 1025+000) e Estação Posterior: Uberaba – ZUB (km 1047+800), no município de Uberaba /MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1968": {
+      "processo": "1968/FCA/2024",
+      "data": "08/04/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos ao projeto de ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de \n13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 1183+242m, entre as estações de Eng. Zander – EEZ (km 1179+000m) e Orion – EON (km 1199+040m), município de Capitão Enéas /MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1963": {
+      "processo": "1963/FCA/2024",
+      "data": "03/04/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede elétrica de distribuição Trifásica 13,8 kV sobre a ferrovia Centro Atlântica no km 796+185m, trecho entre Estação Anterior Ibiá – EIA (km 782+360) e Estação Posterior  Estevão Lobo – EPK (km 815+790), no Município de Ibia  /MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1962": {
+      "processo": "1962/FCA/2024",
+      "data": "22/03/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica km 898+173m, Estação Anterior: Beija-Flor – EBA (km 884+739) e Estação Posterior: Patrocínio – EPC (km 899+337), no município de Patrocínio/MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1961": {
+      "processo": "1961/FCA/2024",
+      "data": "22/03/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção da ocupação transversal aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica – FCA no km 836+208m, entre as estações de Espinosa-DEN (km 835+788m) e Mamona-DMN (km 852 + 615m) no município de Espinosa / MG.\nCoord. UTM: 23L 735336:8349404\nFCA-3YU-DEN-836,208",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1957": {
+      "processo": "1957/FCA/2024",
+      "data": "18/03/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia Aérea de Rede elétrica de distribuição Trifásica 13,8 kV sobre a ferroviaCentro Atlântica no km 860+584m, trecho entre Estação Anterior Tamanduapava – ETM (km 841+000) e Estação Posterior Araxá – EAX (km 870+222), no Município de Araxá /MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1952": {
+      "processo": "1952.002/FCA/2024",
+      "data": "27/02/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Urbana Trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica - FCA, Km 763+542m, trecho entre a Estação Anterior: Carmo do Cajuru - ECJ (Km 763+212m) e Estação Posterior: Amoras EYE (Km 768+ 455m), no município de Carmo do Cajuru - MG.\nCoordenada UTM: 524.003:7.768.120\nCódigo da Travessia: FCA-3YU-ECJ-763.542",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1951": {
+      "processo": "1951/FCA/2024",
+      "data": "22/02/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 665+640m, trecho entre a Estação Anterior: Martins Guimarães - EMG (km: 657+463) e Estação Posterior: Pedro Ferreira - EFY (km: 667+641), no município de Santo Antônio\nCoordenada UTM: 464.203:7.778.216\nCódigo da Travessia: FCA-3YU-EFY-665.640",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1950": {
+      "processo": "1950/FCA/2024",
+      "data": "22/02/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à modificação de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 756+650m, trecho entre a Estação Anterior: Hélio Torres - EHT (KM 754+203m) e Estação Posterior: Carmo Do Cajuru - ECJ (KM 763+212m), no município de Divinópolis - MG\nCoordenada UTM: 519.185:7.770.942\nCódigo da Travessia: FCA-3YU-EHT-756.650",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1947": {
+      "processo": "1947/FCA/2024",
+      "data": "16/02/2024",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "Travessia de RDR 13,8KV, sobre a Ferrovia Centro Atlântica no Km 859+476m .Trecho entre a Estação Anterior Tamanduapava – ETM (km 841+000) e a Estação Posterior Araxá – EAX (km 870+222), no município de Araxá- MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1945": {
+      "processo": "1945.001/FCA/2024",
+      "data": "16/02/2024",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia Aérea de Rede de Distribuição Urbana Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA, Km 446+220m, trecho entre a Estação Anterior Valefértil – ZVF (km 444+890) e Estação Posterior Babaçu – ZQQ (km 460+660), no município de Uberaba –MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1944": {
+      "processo": "1944/FCA/2024",
+      "data": "01/02/2024",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica Km 1125+086mm Entre A Estação Anterior Montes \nClaros – EMC (1115+860) E Estação Posterior Canaci – ENA (Km 1140+000), No Município De Montes Claros - MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1928": {
+      "processo": "1928/FCA/2024",
+      "data": "26/12/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos ao projeto de ocupação transversal aérea de rede de distribuição rural monofásica de energia elétrica de 7,97 kV sobre a Ferrovia Centro Atlântica – FCA no km 1309+470m, entre as estações de Pai Pedro – EYP (km 1306+020m) e Catuti – EEW (km 1328+090m), município de Pai Pedro /MG.\nCoord. UTM: 23L 710392:8285723\nFCA-3YU-EYP-1309,470",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1923": {
+      "processo": "1923.002/FCA/2023",
+      "data": "05/12/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Rural Monofásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 369+630m, trecho entre a Estação Anterior: Itumirim – EII km 361+076m e Estação Posterior: Itirapuan – EIR km 372+250m, no município de Lavras-MG.\nCoordenada UTM (23K): 508778: 7643733 -  Código da Travessia: FCA-3YU-EIR-369.630",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1921": {
+      "processo": "1921.002/FCA/2024",
+      "data": "27/11/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 1109+307m, entre as estações de Glaucilândia – EGL (km 1086+950m) e Montes Claros – EMC (km 1115+860m), município de Montes Claros /MG.\nCoord. UTM: 23k 624313:8145318 / FCA-3YU-EMC-1109,307",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1920": {
+      "processo": "1920.001/FCA/2023",
+      "data": "27/11/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo é apresentar a FCA os itens abaixo relativos à modificação da ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 848+800m, entre as estações de Osório de Almeida – EOA (km 829+632m) e Corinto – ECO (km 852+175m), município de Corinto/MG.\nCoord. UTM: 23k 556869:7966397\nFCA-3YU-EOA-848,800",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1919": {
+      "processo": "1919/FCA/2024",
+      "data": "27/11/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo é apresentar a FCA os itens abaixo relativos a modificação da ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a ferrovia Centro Atlântica – FCA no Km 881+311m, entre as estações de Aporá – EAA (km 869+227m) e Augusto de Lima –EAL (km 897+231m), município de Augusto de Lima/MG.\nCoord. UTM: 23k 566843:7988980 - FCA-3YU-EAA-881,311",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1916": {
+      "processo": "1916.001/FCA/2023",
+      "data": "24/11/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica Km 1126+000m, Estação Anterior: Montes Claros - EMC (Km 1115+860) e Estação Posterior: Canaci - ENA (Km 1140+000), no município de Montes Claros /MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1914": {
+      "processo": "1914.001/FCA/2023",
+      "data": "24/11/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica km 1127+846m, Estação Anterior: Montes Claros - EMC (km 1115+860) e Estação Posterior: Canaci - ENA (km 1140+000), no município de Montes Claros/MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1910": {
+      "processo": "1910/FCA/2023",
+      "data": "07/11/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de rede de distribuição rural trifásica de energia elétrica sobre a Ferrovia Centro Atlântica - FCA, no KM 378+500m, no trecho entre Estação Itirapuã– EIR (km 372 + 250m) e Estação Eng. Bhering – EEB (km 387 + 724m), no Município de Lavras -MG. \nO processo se trata de reanálise do processo 1805.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1907": {
+      "processo": "1907/FCA/2023",
+      "data": "20/10/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Urbana Trifásica de Energia Elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA, Km 851+350m entre a Estação Anterior Tamanduapava - ETM (Km 841+000m) e a Estação Posterior Araxá - EAX (Km 870+222m) no município de Araxá - MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "1171495877",
+      "Modalidade": ""
+    },
+    "1906": {
+      "processo": "1906/FCA/2023",
+      "data": "17/10/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos ao projeto de ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 1349+000, entre as estações de Catuti – EEW (km 1328+090m) e Monte Azul – EMA (km 1354+030m), município de Monte Azul /MG.\nCoord. UTM: 23L 727142:8321118\nFCA-3YU-EMA-1349,000",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1904": {
+      "processo": "1904/FCA/2023",
+      "data": "16/10/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à modificação da ocupação transversal aérea de rede de distribuição rural de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica – FCA no km 859+695m, entre as estações de Corinto – ECO (km 852+175m) e Beltrão – E20 (km 894+289m) no município de Corinto/ MG.\nCoord. UTM: 23k 556560:7975210\nFCA-3YU-ECO-859,695",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1903": {
+      "processo": "1903.001/FCA/2023",
+      "data": "11/10/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Código da Travessia: FCA-3YU-EAW-648.830\nO objetivo desse documento é apresentar a FCA os itens abaixo relativos à modificação de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 648+830m, trecho entre a Estação Anterior: Abacaxis - EAW (km 641+151) e Estação Posterior: Bambuí - EBY (km 657+444), no município de Bambuí- MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1902": {
+      "processo": "1902.001/FCA/2023",
+      "data": "03/10/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica Km 1126+000m, Estação Anterior: Montes Claros - EMC (Km 1115+860) e Estação Posterior: Canaci - ENA (Km 1140+000), no município de Montes Claros /MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1901": {
+      "processo": "1901.001/FCA/2023",
+      "data": "03/10/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica km 1127+846m, Estação Anterior: Montes Claros - EMC (km 1115+860) e Estação Posterior: Canaci - ENA (km 1140+000), no município de Montes Claros/MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1890": {
+      "processo": "1890/FCA/2023",
+      "data": "06/09/2023",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de ocupação transversal aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no Km 843+310m.\n\n>>>> Projeto para reanalise <<<<    --->>> Projeto anterior 1779/FCA/2022",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1888": {
+      "processo": "1888.002/FCA/2023",
+      "data": "25/08/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Urbana Trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica - FCA, Km 419+689m, trecho entre a Estação Anterior: Ribeirão Vermelho – ERV (km: 401+893m) e Estação Posterior Perdões – EPE (km: 421+832m), no município de Perdões MG. \nCoordenada UTM (23K): 492.614:7.667.552 - Código da Travessia: FCA-3YU-EPE-419.689",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1887": {
+      "processo": "1887.003/FCA/2023",
+      "data": "24/08/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à modificação de Travessia Aérea de Rede de Distribuição Urbana Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 561+365m, trecho entre a Estação Anterior: Paulo Menicucci – EWD (km: 552+027) e Estação Posterior: Divinópolis – EDV (km: 563+204), no município de Divinópolis-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1878": {
+      "processo": "1878.001/FCA/2023",
+      "data": "08/08/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica - FCA, Km 705+708m, trecho entre a Estação Anterior: Francisco Brás – EFB (km 688+278) e Estação Posterior: Amadeu Lacerda –EAF (km 706+894), no município de Divinópolis - MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1875": {
+      "processo": "1875/FCA/2023",
+      "data": "31/07/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Modificação de Travessia Aérea de Rede elétrica de distribuição Trifásica 13,8 kV sobre a ferrovia Centro Atlântica no Km 856+245m entre a Estação anterior Tamanduapava-ETM (km 841+000) e Estação posterior Araxá-EAX (km 870+222), no município de Araxá-MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1874": {
+      "processo": "1874.002/FCA/2023",
+      "data": "25/07/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica - FCA, Km 364+750m, trecho entre a Estação Anterior: Itumirim – EII km: 361+076m e Estação Posterior Itirapuan – EIR km:372+250m, no município de Lavras-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1872": {
+      "processo": "1872.002/FCA/2023",
+      "data": "25/07/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8\nkV sobre a Ferrovia Centro Atlântica - FCA, Km 367+067m, trecho entre a Estação Anterior: Itumirim – EII km: 361+076m e Estação Posterior Itirapuan – EIR km: 372+250m, no município de Lavras-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1868": {
+      "processo": "1868.002/FCA/2023",
+      "data": "12/07/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Trata-se de construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica - FCA, Km 372+700m, trecho entre a Estação Anterior: Itirapuan – EIR km: 372+250m e Estação Posterior Campo Belo– EEB km:387+724m, no município de Lavras-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1866": {
+      "processo": "1866.001/FCA/2023",
+      "data": "07/07/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica - FCA, no Km 882 + 000m, trecho entre Estação Anterior Araxá - EAX (Km 870+222) e Estação Posterior - EYF (Km 882+751) no município de Araxá - MG, onde não foi constatado pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1865": {
+      "processo": "1865.001/FCA/2023",
+      "data": "05/07/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 386+570m, trecho entre a Estação Anterior: Itirapuan – EIR (km: 372+250m) e Estação Posterior: Eng. Bhering – EEB (km 387+724m), no município de Lavras-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1864": {
+      "processo": "1864.001/FCA/2023",
+      "data": "30/06/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 375+009m, trecho entre a Estação Anterior: Itirapuan – EIR km: 372+250m e Estação Posterior Eng. Bhering – EEB km: 387+724m, no município de Lavras-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1863": {
+      "processo": "1863.002/FCA/2023",
+      "data": "30/06/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Modificação de Travessia Aérea de Rede elétrica de distribuição Trifásica 13,8 kV sobre a ferrovia Centro Atlântica no km 898+000, trecho entre Estação Anterior Beija Flor – EBA (km 884+739) e Estação Posterior Patrocínio – EPC (km 899+337), no Município de Patrocínio/MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1851": {
+      "processo": "1851.002/FCA/2023",
+      "data": "02/06/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "O objetivo desse documento é apresentar a FCA os itens abaixo relativos à construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 362+420m, trecho entre a Estação Anterior: Itumirim – EII km: 361+076m e Estação Posterior Itirapuan – EIR km: 372+250m, no município de Itumirim-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1843": {
+      "processo": "1843.002/FCA/2023",
+      "data": "25/05/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede de energia de distribuição urbana trifásica 13,8 kV, sobre a ferrovia Centro Atlântica, no km 419 + 833 m, entre as Estação Ribeirão Vermelho - VER (km 401+893m) e posterior Estação Perdões - EPE (km 421+832m) no Município de Perdões/MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1841": {
+      "processo": "1841/FCA/2023",
+      "data": "22/05/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "A necessidade da modificação da RDU Trifásica de 13,8kV, o vão da travessia possui 35,40m irá atender a prefeitura municipal de Lassance – MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1832": {
+      "processo": "1832.001/FCA/2023",
+      "data": "19/05/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 460+820m, trecho entre a Estação Anterior: Cana Verde – EKV km: 440+221m e Estação Posterior Campo Belo– ECB-D km: 462+477m, no município de Campo Belo-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1830": {
+      "processo": "1830.001/FCA/2023",
+      "data": "18/05/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede elétrica de distribuição Trifásica 13,8 KV sobre a ferrovia Centro Atlântica no km 861 + 802 m, trecho entre Estação Tamanduapava - ETM (Km 841+000m) e Estação Araxá-EAX - (Km 870+222m), no Município de Araxá/MG, onde não foi constato a existência de pátio ferroviário no ponto da travessia. O processo é substituição ao processo 1719.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1828": {
+      "processo": "1828.001/FCA/2023",
+      "data": "08/05/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Trata-se de modificação de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 558+650m, trecho entre a Estação Anterior: Paulo Menicucci – EWD km: 552+027m e Estação Posterior Divinópolis –EDV km: 563+204m, no município de Divinópolis-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1827": {
+      "processo": "1827.002/FCA/2023",
+      "data": "08/05/2023",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Trata-se de modificação de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 558+385m, trecho entre a Estação Anterior: Paulo Menicucci – EWD km: 552+027m e Estação Posterior Divinópolis – EDV km: 563+204m, no município de Divinópolis-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1824": {
+      "processo": "1824.001/FCA/2023",
+      "data": "25/04/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Aprovação da Ocupação Transversal sobre a Ferrovia Centro Atlântica - FCA km 498 + 880 m LD Ouro Preto 2 - Gerdau Miguel Burnier, 138kV trecho circuito duplo com a LD Congonhas 3  - Ouro Preto 2,138KV - Projeto: 31529-AVALICON-011\"c\" - Município: Ouro Preto / MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1817": {
+      "processo": "1817.001/FCA/2023",
+      "data": "13/04/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 1064+70m, trecho entre a Estação Anterior: Brejo Alegre – EBJ (km1055+212) e Estação Posterior: Araguari – EAU (km:1066+109), no município de Araguari-MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1809": {
+      "processo": "1809.001/FCA/2023",
+      "data": "03/03/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA, Km:803+834m, trecho entre a Estação Anterior IBIÁ - EIA (km 782+360m) e Estação Posterior ESTEVÃO LOBO-EPK (km 815 + 790m), no município de IBIÁ –MG., onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1804": {
+      "processo": "1804.001/FCA/2023",
+      "data": "15/02/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de rede de distribuição trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA, km 742 + 683 m, trecho entre Estação Cordisburgo– EOR (km 743 + 467m) e Estação Araçaí – EAI (km 728 + 546m), no Município de Cordisburgo-MG, onde não foi constato a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1802": {
+      "processo": "1802.002/FCA/2023",
+      "data": "01/02/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de rede de distribuição rural monofásica 7,97kV para trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica – FCA no km 905+170m, entre as estações de Augusto de Lima – EAL (km 897+231m) e Buenópolis – EBL (km 929+276m) no município de Augusto de Lima / MG, onde não foi constato a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1798": {
+      "processo": "1798.001/FCA/2023",
+      "data": "25/01/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Urbana Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 639+424m, trecho entre a Estação Anterior: \nFranklin Sampaio - EFP (Km 626+274m) e Estação Posterior: Abacaxis - EAW (Km 641+151m), no município de Bambuí-MG, onde não foi constatado a existência de pátio \nferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1785": {
+      "processo": "1785.002/FCA/2023",
+      "data": "12/01/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 1043+560m, trecho entre a Estação Anterior: \nBatuíra – EBT (km 1025+000) e Estação Posterior Uberaba – ZUB (km 1047+800), no município de Uberaba-MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1784": {
+      "processo": "1784.002/FCA/2023",
+      "data": "09/01/2023",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "PROJETO DE MODIFICAÇÃO DE TRAVESSIA (OCUPAÇÃO TRANSVERSAL)P/ ATENDER À REDE AÉREA DE DISTRIBUIÇÃO DE ENERGIA ELÉTRICA EM13,8KV-RDP RURAL, NA FERROVIA FCA, km:1057+766, ESTAÇÃO ANTERIOR:BREJO ALEGRE - EBJ (km 1055+212) / ESTAÇÃO POSTERIOR: ARAGUARI - EAU(km 1066+109), NO MUNICÍPIO DE ARAGUARI/M",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1783": {
+      "processo": "1783.002/FCA/2023",
+      "data": "05/01/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Urbana Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA, Km:876+703m, trecho entre a Estação Anterior ARAXÁ- EAX (km 870+222m) e Estação Posterior BUNGE-ARAXÁ-EYF (km 882 + 751m), no município de Araxá –MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1782": {
+      "processo": "1782.002/FCA/2023",
+      "data": "04/01/2023",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 442+905m, trecho entre a Estação Anterior: Cana Verde – EKV km: 440+221m e Estação Posterior Campo Belo– ECB-D km: 462+477m, no município de Campo Belo-MG, onde não foi constatado a existência de pátio ferroviário no ponto da travessia.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1780": {
+      "processo": "1780.001/FCA/2023",
+      "data": "28/12/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km 444+089, trecho entre a estação posterior Campo Belo ECD-B KM 462+477 e estação anterior Cana Verde EKV KM 440+221 – MG sob concessão FCA no município de Campo Belo – MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1776": {
+      "processo": "1776.001/FCA/2023",
+      "data": "23/12/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Construção de Travessia Aérea de Rede de Distribuição Trifásica de Energia Elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km 861 + 802 m, trecho entre Estação Tamanduapava – ETM, km 841 + 000 m e Estação Araxá – EAX km 870 + 222 m, no Município de Araxá.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1775": {
+      "processo": "1775.002/FCA/2023",
+      "data": "20/12/2022",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "Modificação de travessia aérea existente de rede de distribuição rural monofásica 7,96kV para trifásica de 34,5kV sobre a Ferrovia Centro Atlântica, no km 1202+475m, entre as estações Órion-EON (km 1199+040m) e Messias Lopes-EEM (km1220+050m) no município de Capitão Enéas/ MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1769": {
+      "processo": "1769.001/FCA/2023",
+      "data": "01/12/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Construção de Travessia Aérea de Rede de Distribuição Urbana Trifásica de Energia Elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km 511+000 m, trecho entre a Estação\nOliveira – EOL km 486+470 m e Estação Carmo da Mata – ECM km 511+894 m, no município de Carmo da Mata.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1768": {
+      "processo": "1768.002/FCA/2023",
+      "data": "01/12/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de Energia Elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km 510+260 m, trecho entre a Estação Oliveira – EOL km 486+47 0m e Estação Carmo da Mata – ECM km 511+894 m, no município de Carmo da Mata.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1766": {
+      "processo": "1766.001/FCA/2022",
+      "data": "25/11/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA, km 580 + 284m, trecho entre a Estações de Arcos - EAO e posterior Estação Terminal CSN - ETS, no Município de Arcos/MG,",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1761": {
+      "processo": "1761.002/FCA/2023",
+      "data": "28/10/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Urbana Trifásica de Energia Elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA, km 883 + 37m, trecho entre a Estação Terminal de Fosfatos – ETF KM 892+571m e Estação Bunge Araxá – EYF KM 882+751m, no município de Araxá -MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1757": {
+      "processo": "1757.001/FCA/2022",
+      "data": "10/10/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 511+010m, trecho entre a Estação \nAnterior: Oliveira – EOL km: 486+470m e Estação Posterior: Carmo da Mata – ECM km: 511+894m, no município de Carmo da Mata-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1756": {
+      "processo": "1756.002/FCA/2023",
+      "data": "07/10/2022",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Construção de Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 596+306m, trecho entre a Estação \nAnterior: Calciolândia – E67 (km 594+517) e Estação Posterior Garças de Minas –EGS (km 602+520), no município de Iguatama-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1747": {
+      "processo": "1747.002/FCA/2022",
+      "data": "23/09/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Modificação de ocupação transversal existente aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA (RAMAL DA LAFARGE), km 1+530m, entre as estações de Montes Claros-EMC  (km 1.115+860m) e Pátio da Lafarge (km 2+130m), município de Montes Claros/MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1740": {
+      "processo": "1740.002/FCA/2022",
+      "data": "14/09/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Construção de travessia com circuito duplo aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km 290 + 407m, trecho \nentre a Estação Minduri - EAN (km 289+010m) e posterior Estação Traituba - ETU (km 308 + 390m), no Município de Minduri/MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1737": {
+      "processo": "1737.002/FCA/2022",
+      "data": "12/09/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de rede de distribuição rural trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica - FCA, KM 730+590m, trecho entre as estações EIY ITAMARATI e EPH-PRATINHA, no município de Campos Altos - MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1736": {
+      "processo": "1736.001/FCA/2022",
+      "data": "12/09/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Remoção de travessia aérea de rede de distribuição rural monofásica 7,96kv para a implantação de travessia aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, no km 449+719, trecho entre a estação  posterior Campo Belo ECB-D KM 462+477 – MG e estação anterior Cana Verde  EKV 440+221 –MG, no município de Campo Belo – MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1718": {
+      "processo": "1718.002/FCA/2022",
+      "data": "05/08/2022",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 7,97  kV sobre a Ferrovia Centro Atlântica - FCA, Km 519+050m, trecho entre a Estação Anterior: Carmo da Mata – ECM km: 511+894m e Estação Posterior Gonçalves Ferreira – EGF km: 525+062m, no município de Carmo da Mata-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1707": {
+      "processo": "1707.001/FCA/2022",
+      "data": "13/07/2022",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "Travessia de Rede de Distribuição Aérea Urbana sobre a Ferrovia Centro Atlântica – FCA.Km 525+638m - Ramal de Caçu Trecho entre Estação de Uberaba - ZUB - MG e \nEstação Porto Seco do Triângulo - MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1703": {
+      "processo": "1703.002/FCA/2022",
+      "data": "11/07/2022",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia  aérea de rede elétrica de distribuição rural Trifásica 13,8kV sobre a ferrovia Centro Atlântico no Km 733 + 530m, trecho entre Estação Santo Antônio dos Campos Estação Divinópolis - EDV (KM 744 + 853m) e posterior a Estação Divinópolis - EDV (Km 744 + 853m), no município Divinópolis/MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1701": {
+      "processo": "1701.001/FCA/2022",
+      "data": "06/07/2022",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "Travessia de Rede de Distribuição Aérea Urbana em 13,8kV sobre Ferrovia Centro Atlântica - FCA, km 770+480m. No município de Carmo do Cajuru. Estação Anterior: Amoras – EYE km: 768+455m. Estação Posterior: Angicos – EAG km: 778+615m.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1700": {
+      "processo": "1700.002/FCA/2022",
+      "data": "05/07/2022",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "Construção de travessia de RDA 13,8kV, sobre a rede da FCA, no município de Itaúna, no km 792 + 870 m.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1696": {
+      "processo": "1696.001/FCA/2022",
+      "data": "24/06/2022",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "PROJETO DE OCUPAÇÃO TRANSVERSAL DE REDE DE DISTRIBUIÇÃO ELÉTRICA AÉREA RURAL TRIFÁSICA 13,8kV SOBRE A FERROVIA CENTRO ATLÂNTICA NO km 981+153m ENTRE AS ESTAÇÕES DE BUENO DE PRADO-EBP (km 977+425m) E ENGENHEIRO DOLABELA-EEO (km 989+080m), NO MUNICÍPIO DE JOAQUIM FELÍCIO-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1691": {
+      "processo": "1691.002/FCA/2022",
+      "data": "03/06/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia de RDR em 13,8 kV, sobre ferrovia da FCA, km 559 + 958 m, no município de Formiga. Estação anterior Engenheiro Roxo - E13, estação posterior Arcos - EAO. NS 1157637996",
+      "emails": [],
+      "documentos": [],
+      "NS": "1157637996",
+      "Modalidade": ""
+    },
+    "1690": {
+      "processo": "1690.001/FCA/2022",
+      "data": "03/06/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia de Rede de Distribuição Aérea Urbana em 13,8kV sobre Ferrovia Centro Atlântica - FCA, km 533+970m. Município de Formiga /MG. Estação Anterior: Timboré – ETI km: 523+622m, Estação Posterior: Omar Soares – E68 km: 541+604m. NS 1147481681",
+      "emails": [],
+      "documentos": [],
+      "NS": "1147481681",
+      "Modalidade": ""
+    },
+    "1686": {
+      "processo": "1686.001/FCA/2022",
+      "data": "27/05/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "PROJETO DE OCUPAÇÃO TRANSVERSAL DE REDE DE DISTRIBUIÇÃO ELÉTRICA AÉREA URBANA TRIFÁSICA 13,8kV SOBRE A FERROVIA CENTRO ATLÂNTICA NO km 961+829m ENTRE AS ESTAÇÕES DE LASSANCE-ELA (km 918+989m) E VÁRZEA DA PALMA-EVZ (km 962+575m), NO MUNICÍPIO DE VÁRZEA DA PALMA-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1668": {
+      "processo": "1668.003/FCA/2022",
+      "data": "22/03/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "NS 1142894997. Travessia Aérea de Rede Elétrica de Distribuição \nUrbana Trifásica 13,8 kV sobre a Ferrovia Centro \nAtlântica no km-899+170 m, entre as estações de \nBEIJA FLOR (EBA) km 884 + 739 m) e \nPATROCÍNIO (EPC) km 899 + 337 m), município \nde Patrocínio/MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "1142894997",
+      "Modalidade": ""
+    },
+    "1667": {
+      "processo": "1667.001/FCA/2022",
+      "data": "22/03/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "NS 2000042615. MODIFICAÇÃO DE OCUPAÇÃO TRANSVERSAL EXISTENTE\nDE REDE DE DISTRIBUIÇÃO ELÉTRICA AÉREA RURAL \nMONOFÁSICA-7,96kV PARA TRIFÁSICA-13,8kV SOBRE A \nFERROVIA CENTRO ATLÂNTICA, km 1279+152m. ENTRE AS \nESTAÇÕES DE JANAÚBA-ELN (km 1262+761m) E\nTOCANDIRA-ETO (km 128+840m).\nNO MUNICÍPIO DE PORTEIRINHA/MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "2000042615",
+      "Modalidade": ""
+    },
+    "1661": {
+      "processo": "1661.001/FCA/2022",
+      "data": "03/03/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede elétrica de distribuição \nRural Trifásica 13,8 kV sobre a ferrovia Centro \nAtlântica no km 1002 + 900 m, trecho entre a estação \nde Várzea da Palma - EVZ (km 962+575m) e \nposterior estação Pirapora – EPP (km 1005 + 094m), \nno município de Pirapora – MG.\nFCA-3YU-EPP-1002,900\nNS - 1166306106",
+      "emails": [],
+      "documentos": [],
+      "NS": "1166306106",
+      "Modalidade": ""
+    },
+    "1660": {
+      "processo": "1660.002/FCA/2022",
+      "data": "25/02/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "NS - 2000042021\ntravessia km 917+539",
+      "emails": [],
+      "documentos": [],
+      "NS": "2000042021",
+      "Modalidade": ""
+    },
+    "1638": {
+      "processo": "1638.002/FCA/2022",
+      "data": "14/01/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "ns 1132373546 - 610+871",
+      "emails": [],
+      "documentos": [],
+      "NS": "1132373546",
+      "Modalidade": ""
+    },
+    "1637": {
+      "processo": "1637.002/FCA/2022",
+      "data": "14/01/2022",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "projeto 1132373546 - 608+717",
+      "emails": [],
+      "documentos": [],
+      "NS": "1132373546",
+      "Modalidade": ""
+    },
+    "1633": {
+      "processo": "1633.001/FCA/2022",
+      "data": "04/01/2022",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "Travessia Aérea de Rede Elétrica de Distribuição Rural Trifásica 13,8 kV, sobre a FCA no km 1128+044 m, no município de Montes Claros - MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1623": {
+      "processo": "1623.002/FCA/2022",
+      "data": "22/11/2021",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, Km 801+259m, trecho entre a Estação Anterior: Santanense – ESS Km 796+044m e Estação Posterior: Padre Eustáquio – EEQ Km 804+600m, no município de Itaúna –MG.\nNS 1147426839",
+      "emails": [],
+      "documentos": [],
+      "NS": "1147426839",
+      "Modalidade": ""
+    },
+    "1622": {
+      "processo": "1622.003/FCA/2021",
+      "data": "19/11/2021",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "NS - 1156522570\ntravessia aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro\nAtlântica - FCA, Km 923+669m, trecho entre as Estações de Itaipu-EIU-MG e Estação\nAlpercatas-ERT-MG no município de Perdizes - MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "1156522570",
+      "Modalidade": ""
+    },
+    "1613": {
+      "processo": "1613.002/FCA/2021",
+      "data": "09/09/2021",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "travessia aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8kV sobre a Ferrovia Centro Atlântica - FCA, km 1061 + 497 m, trecho entre a estação de Brejo Alegre - EBJ (Km 1055+212m) e posterior estação Araguari - EAU (km 1066 + 109m), no município de Araguari – MG . NS - 1127622628",
+      "emails": [],
+      "documentos": [],
+      "NS": "1127622628",
+      "Modalidade": ""
+    },
+    "1598": {
+      "processo": "1598.002/FCA/2021",
+      "data": "20/07/2021",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede elétrica de distribuição Trifásica 13,8 kV sobre a ferrovia Centro Atlântica no km 895 + 416 m, trecho entre Estação Patrocínio – EPC (km 899 + 337m) e Estação Beija Flor – EBA (km 884 + 739m), no Município de Patrocínio-MG\nNS - 1140358334",
+      "emails": [],
+      "documentos": [],
+      "NS": "1140358334",
+      "Modalidade": ""
+    },
+    "1567": {
+      "processo": "1567.003/FCA/2021",
+      "data": "04/05/2021",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede elétrica de distribuição Rural Trifásica 13,8 kV sobre a ferrovia Centro Atlântica no km 1063 + 264 m, trecho entre a estação de Brejo Alegre - EBJ (km 1055+212m) e posterior estação Araguari – EAU (km 1066 + 109m), no município de Araguari – MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1566": {
+      "processo": "1566.002/FCA/2021",
+      "data": "04/05/2021",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Travessia aérea de Rede elétrica de distribuição Rural Trifásica 13,8 kV sobre a ferrovia Centro Atlântica no km-568+793m, entre as estações de ENG ROXO E13 (km 555 + 400 m) e ARCOS EAO (km 574 + 425 m), município de Arcos/MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1562": {
+      "processo": "1562.001/FCA/2021",
+      "data": "06/04/2021",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Projeto de Travessia aérea da linha de 138kV denominada LD ARAXÁ 1 - SERYA, 138kV sobre a ferrovia FCA no km 891 + 068 m, localizada em Araxá - MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1546": {
+      "processo": "1546.003/FCA/2021",
+      "data": "15/02/2021",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "travessia aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8\nkV sobre a Ferrovia Centro Atlântica - FCA, km-1044+872m e km-1044+877m, trecho entre as Estações\nEngenheiro Navarro km 1014+690m e posterior Estação Bocaiúva km 1045+395m no\nmunicípio de Bocaiúva – MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1542": {
+      "processo": "1542.003/FCA/2021",
+      "data": "27/01/2021",
+      "situacao": "PROTOCOLO LIBERADO NA ANTT",
+      "descricao": "travessia\naérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro\nAtlântica - FCA, Km 535+659m, trecho entre as Estações da Palestina e Terminal Integrador\nUberaba ZZB no município de Uberaba - MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1535": {
+      "processo": "1535.004/FCA/2021",
+      "data": "08/01/2021",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "travessia aérea trifásica 13,8 kV, com condutores protegidos de 150mm² para as fases, cabo de aço de 9,5mm² para o cabo mensageiro e condutor de alumínio nu 1/0 (53,49 mm²) para o condutor neutro, no KM 786+790M entre as estações Ibiá - EIA (KM 782+360M) e Estevão Lobo - EPK (KM 815 + 790M) no município de Ibiá - MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1530": {
+      "processo": "1530.003/FCA/2020",
+      "data": "17/12/2020",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "travessia aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km 577 + 590m, trecho entre as Estações PALESTINA–ZXJ – MG e IRARÁ-ZYE – MG no município de UBERABA – MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1523": {
+      "processo": "1523.003/FCA/2021",
+      "data": "27/11/2020",
+      "situacao": "ANÁLISE DA ANTT FINALIZADA",
+      "descricao": "Travessia Aérea de Rede de Distribuição Rural Trifásica de energia elétrica de 13,8\nkV sobre a Ferrovia Centro Atlântica - FCA, km 546+340m, trecho entre a Estação\nAnterior Formiga – EFG km 544+044m e Estação Posterior Eng. Roxo – E13 km\n555+400m, no município de Formiga –MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1521": {
+      "processo": "1521.003/FCA/2020",
+      "data": "24/11/2020",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "modificação de travessia existente (substituição de condutores) aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 387 + 486m entre as estações ITIRAPUÃ – EIR (Km 372+250m) e ENGENHEIRO BHERING - EBB (Km 387+724m), no município de Lavras – MG.NS - 1134982473",
+      "emails": [],
+      "documentos": [],
+      "NS": "1134982473",
+      "Modalidade": ""
+    },
+    "1518": {
+      "processo": "1518.001/FCA/2020",
+      "data": "20/11/2020",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "travessia de Rede de Distribuição Aérea Urbana Trifásica de 13,8 KV, sobre o leito da Ferrovia Centro Atlântica S.A., no km 1061+497m, no entre: Estação Batista Frazão km 958+300m e posterior Estação Araguari Km 1065+373m no município de Araguari - MG",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1517": {
+      "processo": "1517.003/FCA/2020",
+      "data": "18/11/2020",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "construção de travessia aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km-1043+842m, trecho entre as Estações Engenheiro Navarro km 1014+690m e posterior Estação Bocaiúva km 1045+395m no município de Bocaiúva – MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1512": {
+      "processo": "1512.003/FCA/2020",
+      "data": "12/11/2020",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "modificação de travessia aérea de rede de distribuição rural monofásica para trifásica\nde energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica-FCA, Km 809+000m,\ntrecho entre a Estação Anterior Odilon Melo EOM 796+200 e Estação Posterior\nGuabiroba EGB 815+900 no município de Ibiá – MG. NS 1131726028",
+      "emails": [],
+      "documentos": [],
+      "NS": "1131726028",
+      "Modalidade": ""
+    },
+    "1504": {
+      "processo": "1504.002/FCA/2020",
+      "data": "26/10/2020",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "Projeto de travessia aérea de linha de distribuição de energia elétrica de 138kV denominada  LD Três Corações 2 - Varginha 4, 138kV sobre a ferrovia FCA.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1503": {
+      "processo": "1503.002/FCA/2020",
+      "data": "26/10/2020",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "Projeto de Travessia aérea de linha de distribuição de energia elétrica de 138kV, denominada LD Três Corações 2 - Varginha 4, 138kV sobre a Ferrovia FCA.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1432": {
+      "processo": "1432.003/FCA/2020",
+      "data": "18/05/2020",
+      "situacao": "CRONOGRAMA FINAL EFETIVO DA OBRA",
+      "descricao": "TRAVESSIA DE REDE AÉREA DE\nDISTRIBUIÇÃDE ENERGIA ELÉTRICA\nTRIFÁSICA, EM 13,8KV,SOBRE A\nFERROVIA CENTRO ATLANTICA, NO km\n749+189m –ESTAÇÃO POSTERIOR EDVDIVINOPOLIS,\nkm 744+853m e ESTAÇÃO\nANTERIOR -EHT-HÉLIO TORRES -km\n754+203m.\nMunicípio Divinópolis /MG\nNS: 1118305731",
+      "emails": [],
+      "documentos": [],
+      "NS": "1118305731",
+      "Modalidade": ""
+    },
+    "1431": {
+      "processo": "1431.002/FCA/2020",
+      "data": "18/05/2020",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "Travessia de Rede de Distribuição Aérea Rural\nEm 13,8kv, sobre Ferrovia Centro Atlântica, No\nkm751+497m\nEstação Posterior Divinópolis –EDV-KM 744+\n853m e Estação Anterior Hélio Torres-EHT-km\n754+203m.\nMunicípio de Divinópolis /MG\nNS: 1118305731",
+      "emails": [],
+      "documentos": [],
+      "NS": "1118305731",
+      "Modalidade": ""
+    },
+    "1422": {
+      "processo": "1422.001/FCA/2020",
+      "data": "03/04/2020",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "travessia aérea de rede de distribuição\nurbana trifásica protegida de energia elétrica sobre a Ferrovia Centro Atlântica\n– FCA, KM 3+400m, corredor centro sudeste no trecho entre a estação\nUberlândia - ZUL Km 643+797m – CONAB no município de Uberlândia –\nMG- ns 1131540324",
+      "emails": [],
+      "documentos": [],
+      "NS": "1131540324",
+      "Modalidade": ""
+    },
+    "1419": {
+      "processo": "1419.002/FCA/2020",
+      "data": "09/03/2020",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "modificação e extensão de travessia aérea de RDR trifásica 13,8 kV existente, com condutores protegidos de 50mm2 para as fases, condutor de alumínio nu CAA 2 AWG (39,22mm2) para o condutor neutro e cabo de aço de 9,5mm2 para o cabo mensageiro, sem o reaproveitamento do material existente, no Km 648+874m, corredor centro sudeste no trecho entre a estação Uberlândia - ZUL (Km 643+797m) e Stevenson – ZHF (Km 668+605m), no município de Uberlândia – MG.NS - 1132635950",
+      "emails": [],
+      "documentos": [],
+      "NS": "1132635950",
+      "Modalidade": ""
+    },
+    "1415": {
+      "processo": "1415.001/FCA/2020",
+      "data": "03/03/2020",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "modificação da travessia aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV existente sobre a Ferrovia Centro Atlântica - FCA no km 1.026 +450m entre as estações Alvino Damião-EAY (KM 998+212m) e José Bittencourt- EJT (KM 1.028+212m), no município de Araguari MG. NS:1131729428",
+      "emails": [],
+      "documentos": [],
+      "NS": "1131729428",
+      "Modalidade": ""
+    },
+    "1409": {
+      "processo": "1409.003/FCA/2020",
+      "data": "05/02/2020",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "Travessia aérea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV\nsobre a Ferrovia Centro Atlântica – FCA, km 488 + 335m, trecho entre as estações de\nOliveira- EOL-km 486 + 470m e Carmo da Mata –ECM-km 511 + 894m , no\nmunicípio de Oliveira -MG NS 1115735967-C.",
+      "emails": [],
+      "documentos": [],
+      "NS": "1115735967",
+      "Modalidade": ""
+    },
+    "1389": {
+      "processo": "1389.001/FCA/2020",
+      "data": "06/01/2020",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "recondutoramento de cabo da travessia aérea existente de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km 1170 + 865m, trecho entre as estações de Canaci-ENA (km 1140 + 000m) e Eng. Zander-EEZ (km 1179 + 002m), no município de Capitão Enéas-MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1369": {
+      "processo": "1369.002/FCA/2019",
+      "data": "25/10/2019",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "TRAVESSIA AÉREA DA LINHA DISTRIBUIÇÃO DE ENERGIA ELÉTRICA, EM 138kV DENOMINADA LD2 SANTA LUZIA 1 - VESPASIANO 2, 138kV  SOBRE A FERROVIA CENTRO ATLÂNTICA NO km 611 + 040 m -  MUNICÍPIO DE SANTA LUZIA.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "1359": {
+      "processo": "1359.003/FCA/2019",
+      "data": "23/09/2019",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "modificação de travessia existente (substituição de condutores) aérea e subterrânea de rede de distribuição urbana trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica – FCA no km 391 + 610m entre as estações ENGENHEIRO BHERING e ESTAÇÃO DE LAVRAS, no município de Lavras – MG. NS 1112551974",
+      "emails": [],
+      "documentos": [],
+      "NS": "1112551974",
+      "Modalidade": ""
+    },
+    "1250": {
+      "processo": "1250.005/FCA/2018",
+      "data": "17/12/2018",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "construção de travessia aérea de rede de distribuição rural trifásica de energia elétrica de 13,8 kV sobre a Ferrovia Centro Atlântica - FCA, km 899+419 m, trecho entre as Estações Corinto – MG e Augusto de lima – MG no município de Corinto – MG.",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    },
+    "528": {
+      "processo": "039.003/FCA/2017",
+      "data": "28/06/2017",
+      "situacao": "MOBILIZAÇÃO DA OBRA",
+      "descricao": "",
+      "emails": [],
+      "documentos": [],
+      "NS": "",
+      "Modalidade": ""
+    }
+  }
+}

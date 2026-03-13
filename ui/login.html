@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Sistema de Processos</title>
+  <style>
+    :root {
+      --primary: #0B5D1E;
+      --primary-soft: #E6F2E8;
+      --accent: #2D4A7A;
+      --bg: #f4f7fb;
+      --card: #FFFFFF;
+      --border: #d0d7e1;
+      --muted: #666;
+      --radius: 8px;
+      --shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, var(--primary) 0%, #094A17 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .login-container {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+      width: 100%;
+      max-width: 420px;
+      animation: slideUp 0.4s ease-out;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .login-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .login-header h1 {
+      color: var(--primary);
+      font-size: 26px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .login-header p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      color: #333;
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px 15px;
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      font-size: 14px;
+      transition: all 0.3s;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(11, 93, 30, 0.1);
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 14px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: var(--radius);
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      margin-top: 10px;
+    }
+
+    .btn-login:hover {
+      background: #094A17;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 20px rgba(11, 93, 30, 0.4);
+    }
+
+    .btn-login:active {
+      transform: translateY(0);
+    }
+
+    .btn-login:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .error-message, .success-message {
+      padding: 12px;
+      border-radius: var(--radius);
+      margin-bottom: 20px;
+      font-size: 14px;
+      display: none;
+      animation: fadeIn 0.3s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .error-message {
+      background: #fee;
+      color: #c33;
+      border: 1px solid #fcc;
+    }
+
+    .success-message {
+      background: #efe;
+      color: #3c3;
+      border: 1px solid #cfc;
+    }
+
+    .error-message.show, .success-message.show {
+      display: block;
+    }
+
+    .footer-text {
+      text-align: center;
+      margin-top: 25px;
+      color: #999;
+      font-size: 12px;
+    }
+
+    .logo-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .logo-text {
+      font-size: 48px;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .loading-spinner {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      border: 2px solid #ffffff;
+      border-radius: 50%;
+      border-top-color: transparent;
+      animation: spin 0.6s linear infinite;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .hide {
+      display: none !important;
+    }
+
+    .perfil-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <div class="logo-container">
+      <div class="logo-text">🔐</div>
+    </div>
+
+    <div class="login-header">
+      <h1>Sistema Integrado de Travessias</h1>
+      <p id="headerSubtitle">Faça login para continuar</p>
+    </div>
+
+    <div id="errorMessage" class="error-message"></div>
+    <div id="successMessage" class="success-message"></div>
+
+    <!-- FORMULÁRIO DE LOGIN -->
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="matricula">Matrícula</label>
+        <input 
+          type="text" 
+          id="matricula" 
+          name="matricula" 
+          placeholder="Digite sua matrícula"
+          required
+          autocomplete="username"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="senha">Senha</label>
+        <input 
+          type="password" 
+          id="senha" 
+          name="senha" 
+          placeholder="Digite sua senha"
+          required
+          autocomplete="current-password"
+        >
+      </div>
+
+      <button type="submit" class="btn-login" id="btnLogin">
+        Entrar
+      </button>
+    </form>
+
+    <!-- FORMULÁRIO DE PRIMEIRO ACESSO (oculto inicialmente) -->
+    <form id="firstAccessForm" class="hide">
+      <div class="form-group">
+        <label for="nomeCompleto">Nome *</label>
+        <input 
+          type="text" 
+          id="nomeCompleto" 
+          name="nomeCompleto" 
+          placeholder="Digite seu nome"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="email">E-mail *</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="seu.email@exemplo.com"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="novaSenha">Nova Senha *</label>
+        <input 
+          type="password" 
+          id="novaSenha" 
+          name="novaSenha" 
+          placeholder="Digite uma nova senha (mínimo 6 caracteres)"
+          required
+          minlength="6"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="confirmarSenha">Confirmar Senha *</label>
+        <input 
+          type="password" 
+          id="confirmarSenha" 
+          name="confirmarSenha" 
+          placeholder="Confirme sua nova senha"
+          required
+          minlength="6"
+        >
+      </div>
+
+      <div style="text-align: center; margin-bottom: 15px;">
+        <span class="perfil-badge" id="perfilBadge"></span>
+      </div>
+
+      <button type="submit" class="btn-login" id="btnFirstAccess">
+        Completar Cadastro
+      </button>
+    </form>
+
+    <div class="footer-text">
+      Travessia - Sistema de Gerenciamento
+    </div>
+  </div>
+
+  <script>
+    const loginForm = document.getElementById('loginForm');
+    const firstAccessForm = document.getElementById('firstAccessForm');
+    const matriculaInput = document.getElementById('matricula');
+    const senhaInput = document.getElementById('senha');
+    const errorMessage = document.getElementById('errorMessage');
+    const successMessage = document.getElementById('successMessage');
+    const headerSubtitle = document.getElementById('headerSubtitle');
+    const btnLogin = document.getElementById('btnLogin');
+    const btnFirstAccess = document.getElementById('btnFirstAccess');
+
+    let currentUserData = null;
+
+    // Verificar se já está logado
+    const storedSession = localStorage.getItem('userSession');
+    if (storedSession) {
+      try {
+        const session = JSON.parse(storedSession);
+        if (session.matricula && !session.primeiroAcesso) {
+          window.location.href = 'index.html';
+        }
+      } catch (e) {
+        localStorage.removeItem('userSession');
+      }
+    }
+
+    // LOGIN
+    loginForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      const matricula = matriculaInput.value.trim();
+      const senha = senhaInput.value.trim();
+      
+      if (!matricula || !senha) {
+        showError('Por favor, preencha todos os campos');
+        return;
+      }
+
+      btnLogin.disabled = true;
+      btnLogin.innerHTML = '<span class="loading-spinner"></span>Entrando...';
+
+      try {
+        const response = await fetch('/api/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ matricula, senha })
+        });
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          if (result.user.primeiroAcesso) {
+            // Primeiro acesso - mostrar formulário de cadastro
+            currentUserData = result.user;
+            showFirstAccessForm();
+          } else {
+            // Login normal - salvar sessão e redirecionar
+            saveSession(result.user);
+            showSuccess('Login realizado com sucesso!');
+            setTimeout(() => {
+              window.location.href = 'index.html';
+            }, 500);
+          }
+        } else {
+          showError(result.message || 'Matrícula ou senha incorretos');
+        }
+      } catch (error) {
+        console.error('Erro no login:', error);
+        showError('Erro de conexão com o servidor');
+      } finally {
+        btnLogin.disabled = false;
+        btnLogin.innerHTML = 'Entrar';
+      }
+    });
+
+    // PRIMEIRO ACESSO
+    firstAccessForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const nomeCompleto = document.getElementById('nomeCompleto').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const novaSenha = document.getElementById('novaSenha').value;
+      const confirmarSenha = document.getElementById('confirmarSenha').value;
+
+      // Validações
+      if (!nomeCompleto || nomeCompleto.length < 3) {
+        showError('Por favor, digite seu nome completo');
+        return;
+      }
+
+      if (!email || !email.includes('@')) {
+        showError('Por favor, digite um e-mail válido');
+        return;
+      }
+
+      if (novaSenha.length < 6) {
+        showError('A senha deve ter no mínimo 6 caracteres');
+        return;
+      }
+
+      if (novaSenha !== confirmarSenha) {
+        showError('As senhas não coincidem');
+        return;
+      }
+
+      btnFirstAccess.disabled = true;
+      btnFirstAccess.innerHTML = '<span class="loading-spinner"></span>Salvando...';
+
+      try {
+        const response = await fetch('/api/complete-registration', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            matricula: currentUserData.matricula,
+            nome: nomeCompleto,
+            email: email,
+            senha: novaSenha
+          })
+        });
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          // Atualizar dados do usuário
+          currentUserData.nome = nomeCompleto;
+          currentUserData.email = email;
+          currentUserData.primeiroAcesso = false;
+          
+          saveSession(currentUserData);
+          showSuccess('Cadastro completado com sucesso!');
+          
+          setTimeout(() => {
+            window.location.href = 'index.html';
+          }, 1000);
+        } else {
+          showError(result.message || 'Erro ao completar cadastro');
+        }
+      } catch (error) {
+        console.error('Erro no cadastro:', error);
+        showError('Erro de conexão com o servidor');
+      } finally {
+        btnFirstAccess.disabled = false;
+        btnFirstAccess.innerHTML = 'Completar Cadastro';
+      }
+    });
+
+    function showFirstAccessForm() {
+      loginForm.classList.add('hide');
+      firstAccessForm.classList.remove('hide');
+      headerSubtitle.textContent = 'Complete seu cadastro';
+      
+      const perfilBadge = document.getElementById('perfilBadge');
+      perfilBadge.textContent = `Perfil: ${formatPerfil(currentUserData.perfil)}`;
+      
+      showSuccess('Primeiro acesso detectado! Por favor, complete seu cadastro.');
+    }
+
+    function formatPerfil(perfil) {
+      const perfis = {
+        'admin': 'Administrador',
+        'coordenador': 'Coordenador',
+        'tecnico': 'Técnico',
+        'visualizacao': 'Visualização'
+      };
+      return perfis[perfil] || perfil;
+    }
+
+    function saveSession(user) {
+      const session = {
+        matricula: user.matricula,
+        nome: user.nome,
+        email: user.email,
+        perfil: user.perfil,
+        primeiroAcesso: user.primeiroAcesso,
+        loginTime: new Date().toISOString()
+      };
+      localStorage.setItem('userSession', JSON.stringify(session));
+    }
+
+    function showError(message) {
+      errorMessage.textContent = message;
+      errorMessage.classList.add('show');
+      successMessage.classList.remove('show');
+      
+      setTimeout(() => {
+        errorMessage.classList.remove('show');
+      }, 5000);
+    }
+
+    function showSuccess(message) {
+      successMessage.textContent = message;
+      successMessage.classList.add('show');
+      errorMessage.classList.remove('show');
+    }
+
+    // Focar no campo de matrícula ao carregar
+    matriculaInput.focus();
+  </script>
+</body>
+</html>

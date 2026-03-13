@@ -1,0 +1,128 @@
+{
+  "requests": [
+    {
+      "id": "f1f1f80d-64ca-4415-a0d2-acf4c5c71f55",
+      "user_id": "C058552",
+      "name": "Heloisa de Sousa Vieira",
+      "matricula": "C058552",
+      "start_date": "2026-03-16",
+      "end_date": "2026-03-26",
+      "days": 11,
+      "status": "pending",
+      "created_at": "2026-03-09T12:36:42.663Z",
+      "updated_at": "2026-03-09T12:36:42.663Z",
+      "approver_id": null,
+      "approver_comment": null,
+      "history": [
+        {
+          "action": "created",
+          "by": "C058552",
+          "at": "2026-03-09T12:36:42.663Z",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "5d8ca3c5-2c50-4d2d-8507-4d93057d8f31",
+      "user_id": "C058552",
+      "name": "Heloisa de Sousa Vieira",
+      "matricula": "C058552",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-25",
+      "days": 5,
+      "status": "pending",
+      "created_at": "2026-03-09T12:51:21.728Z",
+      "updated_at": "2026-03-09T12:51:21.728Z",
+      "approver_id": null,
+      "approver_comment": null,
+      "history": [
+        {
+          "action": "created",
+          "by": "C058552",
+          "at": "2026-03-09T12:51:21.728Z",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "bb872793-157b-477b-a84d-096181b0ab06",
+      "user_id": "C059104",
+      "name": "Henrique Jardim Villefort",
+      "matricula": "C059104",
+      "start_date": "2026-08-03",
+      "end_date": "2026-08-21",
+      "days": 19,
+      "status": "approved",
+      "created_at": "2026-03-09T16:14:43.743Z",
+      "updated_at": "2026-03-09T16:14:51.756Z",
+      "approver_id": "C059104",
+      "approver_comment": null,
+      "history": [
+        {
+          "action": "created",
+          "by": "C059104",
+          "at": "2026-03-09T16:14:43.743Z",
+          "note": null
+        },
+        {
+          "action": "approve",
+          "by": "C059104",
+          "at": "2026-03-09T16:14:51.756Z",
+          "note": null
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    [
+      "C057840",
+      "C060291",
+      "C060182",
+      "C060305"
+    ],
+    [
+      "C060182",
+      "C058552"
+    ],
+    [
+      "C057840",
+      "E269936"
+    ],
+    [
+      "C060291",
+      "E270056"
+    ],
+    [
+      "C060305",
+      "E269926"
+    ],
+    [
+      "C060305",
+      "E269936"
+    ],
+    [
+      "C060305",
+      "E269942"
+    ],
+    [
+      "C057840",
+      "E270056"
+    ],
+    [
+      "C060291",
+      "E269942"
+    ]
+  ],
+  "_conflict_legend": {
+    "C057840": "Lincon Daniel Costa",
+    "C060291": "Júlio César da Silva",
+    "C060182": "Rodolfo Gabriel Moreira",
+    "C060305": "Matheus Felipe Fernandes Neto",
+    "C058552": "Heloisa de Souza Vieira",
+    "E269936": "Pedro Henrique Soares Torga do Carmo",
+    "E270056": "Laura Soares Santos",
+    "E269926": "Pedro Henriques Ribeiro Couto",
+    "E269942": "Adalgiza Fernandes Ribeiro",
+    "E270057": "Eliane Teodoro Alves"
+  }
+}
