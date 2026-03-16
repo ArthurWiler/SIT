@@ -22,13 +22,13 @@
     },
     "E269926": {
       "matricula": "E269926",
-      "nome": "",
-      "email": "",
-      "senha": "123",
+      "nome": "Pedro Couto",
+      "email": "pedro.hcouto@cemig.com.br",
+      "senha": "$2a$10$HDaySvDThRahrm7.tEU.TeuBSS.04.CbPLIHGhBRamP3OowB.VQgG",
       "perfil": "tecnico",
-      "primeiroAcesso": true,
+      "primeiroAcesso": false,
       "dataCriacao": "2026-01-29T10:00:00.000Z",
-      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+      "ultimoAcesso": "2026-03-12T16:19:34.476Z"
     },
     "E267920": {
       "matricula": "E267920",
@@ -40,8 +40,8 @@
       "dataCriacao": "2026-01-29T10:00:00.000Z",
       "ultimoAcesso": "2026-01-29T03:14:56.814Z"
     },
-    "E268290": {
-      "matricula": "E268290",
+    "E206816": {
+      "matricula": "E206816",
       "nome": "",
       "email": "",
       "senha": "123",
@@ -50,15 +50,25 @@
       "dataCriacao": "2026-01-29T10:00:00.000Z",
       "ultimoAcesso": "2026-01-29T03:14:56.814Z"
     },
+    "E268290": {
+      "matricula": "E268290",
+      "nome": "ELIANE TEODORO ALVES",
+      "email": "eliane.teodoro@cemig.com.br",
+      "senha": "$2a$10$rwOFj1ZaDkKIeRGfVN8DhOVLforkimELnuvqqevcWYR3iaBMu4Jwq",
+      "perfil": "tecnico",
+      "primeiroAcesso": false,
+      "dataCriacao": "2026-01-29T10:00:00.000Z",
+      "ultimoAcesso": "2026-03-11T19:16:08.274Z"
+    },
     "E270056": {
       "matricula": "E270056",
-      "nome": "",
-      "email": "",
-      "senha": "123",
+      "nome": "Laura Soares Santos",
+      "email": "laura.santos@cemig.com.br",
+      "senha": "$2a$10$VhQgg3FffMpDTvuyaOcKe.KucCdGSIdqJTI090520OyAlD001l0oC",
       "perfil": "tecnico",
-      "primeiroAcesso": true,
+      "primeiroAcesso": false,
       "dataCriacao": "2026-01-29T10:00:00.000Z",
-      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+      "ultimoAcesso": "2026-03-12T12:09:39.730Z"
     },
     "E269939": {
       "matricula": "E269939",
@@ -72,23 +82,23 @@
     },
     "E269936": {
       "matricula": "E269936",
-      "nome": "",
-      "email": "",
-      "senha": "123",
+      "nome": "PEDRO HENRIQUE SOARES TORGA DO CARMO",
+      "email": "pedro.carmo@cemig.com.br",
+      "senha": "$2a$10$ByFArjhpeLLIjDeZ6MyAMuf11NU.4g4IM5Un8LPsgdhz2eraNyQbS",
       "perfil": "tecnico",
-      "primeiroAcesso": true,
+      "primeiroAcesso": false,
       "dataCriacao": "2026-01-29T10:00:00.000Z",
-      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+      "ultimoAcesso": "2026-03-11T19:37:48.218Z"
     },
     "E269942": {
       "matricula": "E269942",
-      "nome": "",
-      "email": "",
-      "senha": "123",
+      "nome": "ADALGIZA FERNANDES RIBEIRO",
+      "email": "adalgiza.ribeiro@cemig.com.br",
+      "senha": "$2a$10$IPuq7gvupFxnodN.Ml1MI.7WLTBtUlxbEjPAImthnpzzx9iVl2any",
       "perfil": "tecnico",
-      "primeiroAcesso": true,
+      "primeiroAcesso": false,
       "dataCriacao": "2026-01-29T10:00:00.000Z",
-      "ultimoAcesso": "2026-01-29T03:14:56.814Z"
+      "ultimoAcesso": "2026-03-12T13:59:08.186Z"
     },
     "C058552": {
       "matricula": "C058552",
@@ -142,23 +152,23 @@
     },
     "C060182": {
       "matricula": "C060182",
-      "nome": "",
-      "email": "",
-      "senha": "123",
+      "nome": "RODOLFO GABRIEL MOREIRA",
+      "email": "rodolfo.gamoreira@cemig.com.br",
+      "senha": "$2a$10$yca9eLoqGtpUk7vojby.1OuV6X5YXMEMixdbTKoTbLPGVR9F2u6sm",
       "perfil": "tecnico",
-      "primeiroAcesso": true,
+      "primeiroAcesso": false,
       "dataCriacao": "2026-01-29T10:05:00.000Z",
-      "ultimoAcesso": "2026-01-29T15:00:00.000Z"
+      "ultimoAcesso": "2026-03-10T18:07:47.617Z"
     },
     "C055430": {
       "matricula": "C055430",
-      "nome": "",
-      "email": "",
-      "senha": "123",
+      "nome": "Bernardo",
+      "email": "bpsilva@cemig.com.br",
+      "senha": "$2a$10$.roEXTW0ICFyh4hWoGVcduNme4TKB6Yl/YlTDo6xjkdyyJXmMBOqy",
       "perfil": "coordenador",
-      "primeiroAcesso": true,
+      "primeiroAcesso": false,
       "dataCriacao": "2026-01-29T10:05:00.000Z",
-      "ultimoAcesso": "2026-01-29T15:00:00.000Z"
+      "ultimoAcesso": "2026-03-10T18:08:49.569Z"
     }
   }
 }

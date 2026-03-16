@@ -30,16 +30,22 @@
       "start_date": "2026-12-21",
       "end_date": "2026-12-25",
       "days": 5,
-      "status": "pending",
+      "status": "rejected",
       "created_at": "2026-03-09T12:51:21.728Z",
-      "updated_at": "2026-03-09T12:51:21.728Z",
-      "approver_id": null,
+      "updated_at": "2026-03-12T11:40:17.534Z",
+      "approver_id": "C059104",
       "approver_comment": null,
       "history": [
         {
           "action": "created",
           "by": "C058552",
           "at": "2026-03-09T12:51:21.728Z",
+          "note": null
+        },
+        {
+          "action": "reject",
+          "by": "C059104",
+          "at": "2026-03-12T11:40:17.534Z",
           "note": null
         }
       ]
@@ -68,6 +74,72 @@
           "action": "approve",
           "by": "C059104",
           "at": "2026-03-09T16:14:51.756Z",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "098db4f2-47cd-46e7-855e-52da11e47e2b",
+      "user_id": "C060182",
+      "name": "RODOLFO GABRIEL MOREIRA",
+      "matricula": "C060182",
+      "start_date": "2026-04-06",
+      "end_date": "2026-04-19",
+      "days": 14,
+      "status": "pending",
+      "created_at": "2026-03-10T18:46:42.967Z",
+      "updated_at": "2026-03-10T18:46:42.967Z",
+      "approver_id": null,
+      "approver_comment": null,
+      "history": [
+        {
+          "action": "created",
+          "by": "C060182",
+          "at": "2026-03-10T18:46:42.967Z",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "a5c116bb-b3de-4c5e-86ab-bf3e9e77d16e",
+      "user_id": "C060182",
+      "name": "RODOLFO GABRIEL MOREIRA",
+      "matricula": "C060182",
+      "start_date": "2026-06-08",
+      "end_date": "2026-06-12",
+      "days": 5,
+      "status": "pending",
+      "created_at": "2026-03-10T18:47:08.172Z",
+      "updated_at": "2026-03-10T18:47:08.172Z",
+      "approver_id": null,
+      "approver_comment": null,
+      "history": [
+        {
+          "action": "created",
+          "by": "C060182",
+          "at": "2026-03-10T18:47:08.172Z",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "168cd3ec-ada7-41bf-b06e-f923338ff01e",
+      "user_id": "C060182",
+      "name": "RODOLFO GABRIEL MOREIRA",
+      "matricula": "C060182",
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-07",
+      "days": 11,
+      "status": "pending",
+      "created_at": "2026-03-10T18:48:56.791Z",
+      "updated_at": "2026-03-10T18:48:56.791Z",
+      "approver_id": null,
+      "approver_comment": null,
+      "history": [
+        {
+          "action": "created",
+          "by": "C060182",
+          "at": "2026-03-10T18:48:56.791Z",
           "note": null
         }
       ]

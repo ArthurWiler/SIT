@@ -54,7 +54,8 @@ const DOCS_FIXOS_DIR = path.join(DATA_DIR, "documentos_fixos");
 if (!fs.existsSync(UPLOADS_DIR)) fs.mkdirSync(UPLOADS_DIR, { recursive: true });
 if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
 if (!fs.existsSync(LOGS_DIR)) fs.mkdirSync(LOGS_DIR, { recursive: true });
-if (!fs.existsSync(DOCS_FIXOS_DIR)) fs.mkdirSync(DOCS_FIXOS_DIR, { recursive: true });
+if (!fs.existsSync(DOCS_FIXOS_DIR))
+  fs.mkdirSync(DOCS_FIXOS_DIR, { recursive: true });
 
 // ── Jobs em execução (protocolar) ──────────────────────────────────
 // Map<jobId, { status, logs[], startedAt, tipo }>
@@ -608,6 +609,16 @@ app.post(
       payload[`${field}_paths`] = await mergeFiles(files, field);
     }
 
+    // Injetar documentos fixos (rota legada)
+    const legacyJobDir = path.join(UPLOADS_DIR, "legacy_" + Date.now());
+    fs.mkdirSync(legacyJobDir, { recursive: true });
+    const fixosPaths = injectDocumentosFixos(legacyJobDir, payload);
+    if (fixosPaths.length > 0) {
+      console.log(
+        `[protocolar-legacy] ${fixosPaths.length} documento(s) fixo(s) injetado(s)`,
+      );
+    }
+
     try {
       const result = await runScraperDER(
         payload,
@@ -620,6 +631,7 @@ app.post(
       res.status(500).json({ success: false, error: err.message, logs: [] });
     } finally {
       cleanupUploads(anexosPaths);
+      cleanupJobDir(legacyJobDir);
     }
   },
 );
@@ -629,28 +641,95 @@ app.post(
 // ==========================================
 
 /**
- * Copia documentos fixos para o diretório do job.
- * Retorna mapeamento { docType: [paths] } para injeção no payload.
+ * Categorias de documento reconhecidas pelo portal DER.
+ * Usado para mapear documentos fixos às chaves {docType}_paths do payload.
  */
-function injectDocumentosFixos(jobDir) {
+const DOC_TYPE_KEYS = [
+  "art",
+  "cnpj",
+  "contrato",
+  "cronograma",
+  "identificacao",
+  "estatuto",
+  "sinalizacao",
+  "requerimento",
+  "ocupacao",
+];
+
+/**
+ * Copia documentos fixos para o diretório do job E injeta os caminhos
+ * diretamente nas chaves {docType}_paths do payload, para que os
+ * scrappers os enviem junto com os demais documentos.
+ *
+ * Convenção de nomenclatura na pasta documentos_fixos/:
+ *   cnpj_CEMIG.pdf        → categoria "cnpj"
+ *   contrato_Social.pdf   → categoria "contrato"
+ *   estatuto_CEMIG.pdf    → categoria "estatuto"
+ *   identificacao_RT.pdf  → categoria "identificacao"
+ *
+ * O prefixo antes do primeiro "_" ou "." (sem extensão) deve coincidir
+ * com uma das chaves de DOC_TYPE_KEYS. Arquivos que não casarem com
+ * nenhuma categoria são logados como aviso e ignorados.
+ *
+ * @param {string} jobDir  — diretório temporário do job
+ * @param {object} payload — payload que será enviado ao scrapper (mutado in-place)
+ * @returns {string[]}     — lista de caminhos copiados (para cleanup)
+ */
+function injectDocumentosFixos(jobDir, payload) {
   const fixosDestDir = path.join(jobDir, "documentos_fixos");
-  if (!fs.existsSync(fixosDestDir)) fs.mkdirSync(fixosDestDir, { recursive: true });
+  if (!fs.existsSync(fixosDestDir))
+    fs.mkdirSync(fixosDestDir, { recursive: true });
 
   const copiedPaths = [];
-  if (fs.existsSync(DOCS_FIXOS_DIR)) {
-    const files = fs.readdirSync(DOCS_FIXOS_DIR).filter(f => !f.startsWith('.'));
-    files.forEach(f => {
-      const src = path.join(DOCS_FIXOS_DIR, f);
-      const dest = path.join(fixosDestDir, f);
-      try {
-        fs.copyFileSync(src, dest);
-        copiedPaths.push(dest);
-        console.log(`[documentos_fixos] Copiado: ${f}`);
-      } catch (e) {
-        console.error(`[documentos_fixos] Erro ao copiar ${f}: ${e.message}`);
+  if (!fs.existsSync(DOCS_FIXOS_DIR)) return copiedPaths;
+
+  const files = fs
+    .readdirSync(DOCS_FIXOS_DIR)
+    .filter((f) => !f.startsWith("."));
+
+  files.forEach((f) => {
+    const src = path.join(DOCS_FIXOS_DIR, f);
+
+    // Ignorar diretórios
+    try {
+      if (!fs.statSync(src).isFile()) return;
+    } catch (_) {
+      return;
+    }
+
+    const dest = path.join(fixosDestDir, f);
+    try {
+      fs.copyFileSync(src, dest);
+      copiedPaths.push(dest);
+    } catch (e) {
+      console.error(`[documentos_fixos] Erro ao copiar ${f}: ${e.message}`);
+      return;
+    }
+
+    // Detectar categoria pelo prefixo do nome do arquivo
+    const nameLower = f.toLowerCase();
+    let matched = false;
+    for (const docKey of DOC_TYPE_KEYS) {
+      if (
+        nameLower.startsWith(docKey + "_") ||
+        nameLower.startsWith(docKey + ".")
+      ) {
+        const pathKey = `${docKey}_paths`;
+        if (!Array.isArray(payload[pathKey])) payload[pathKey] = [];
+        payload[pathKey].push(dest);
+        console.log(`[documentos_fixos] ${f} → ${pathKey}`);
+        matched = true;
+        break;
       }
-    });
-  }
+    }
+
+    if (!matched) {
+      console.warn(
+        `[documentos_fixos] ⚠ "${f}" não corresponde a nenhuma categoria (${DOC_TYPE_KEYS.join(", ")}). Arquivo ignorado.`,
+      );
+    }
+  });
+
   return copiedPaths;
 }
 
@@ -673,10 +752,14 @@ function cleanupJobDir(jobDir) {
  */
 function getScrapperByTipo(tipo) {
   switch (tipo) {
-    case "transversal":  return runScraperTransversal || runScraperDER;
-    case "longitudinal": return runScraperLongitudinal || runScraperDER;
-    case "combinada":    return runScraperCombinado || runScraperDER;
-    default: return null;
+    case "transversal":
+      return runScraperTransversal || runScraperDER;
+    case "longitudinal":
+      return runScraperLongitudinal || runScraperDER;
+    case "combinada":
+      return runScraperCombinado || runScraperDER;
+    default:
+      return null;
   }
 }
 
@@ -689,11 +772,30 @@ app.get("/api/documentos-fixos", (req, res) => {
     if (!fs.existsSync(DOCS_FIXOS_DIR)) {
       return res.json({ ok: true, files: [] });
     }
-    const files = fs.readdirSync(DOCS_FIXOS_DIR)
-      .filter(f => !f.startsWith('.'))
-      .map(f => {
+    const files = fs
+      .readdirSync(DOCS_FIXOS_DIR)
+      .filter((f) => !f.startsWith("."))
+      .filter((f) => {
+        try {
+          return fs.statSync(path.join(DOCS_FIXOS_DIR, f)).isFile();
+        } catch (_) {
+          return false;
+        }
+      })
+      .map((f) => {
         const stats = fs.statSync(path.join(DOCS_FIXOS_DIR, f));
-        return { name: f, size: stats.size };
+        const nameLower = f.toLowerCase();
+        let categoria = null;
+        for (const docKey of DOC_TYPE_KEYS) {
+          if (
+            nameLower.startsWith(docKey + "_") ||
+            nameLower.startsWith(docKey + ".")
+          ) {
+            categoria = docKey;
+            break;
+          }
+        }
+        return { name: f, size: stats.size, categoria };
       });
     res.json({ ok: true, files });
   } catch (e) {
@@ -725,23 +827,32 @@ app.post(
   async (req, res) => {
     const tipo = req.params.tipo;
     if (!["transversal", "longitudinal", "combinada"].includes(tipo)) {
-      return res.status(400).json({ success: false, error: `Tipo inválido: ${tipo}` });
+      return res
+        .status(400)
+        .json({ success: false, error: `Tipo inválido: ${tipo}` });
     }
 
     const scraperFn = getScrapperByTipo(tipo);
     if (!scraperFn) {
-      return res.status(501).json({ success: false, error: `Scrapper para "${tipo}" não encontrado.` });
+      return res.status(501).json({
+        success: false,
+        error: `Scrapper para "${tipo}" não encontrado.`,
+      });
     }
 
     let payload;
     try {
       payload = JSON.parse(req.body.payload || "{}");
     } catch (e) {
-      return res.status(400).json({ success: false, error: "Payload inválido: " + e.message });
+      return res
+        .status(400)
+        .json({ success: false, error: "Payload inválido: " + e.message });
     }
 
     if (!payload.ns || !payload.ns.trim()) {
-      return res.status(400).json({ success: false, error: "Campo NS é obrigatório." });
+      return res
+        .status(400)
+        .json({ success: false, error: "Campo NS é obrigatório." });
     }
 
     const jobId = uuidv4();
@@ -755,8 +866,17 @@ app.post(
 
     // Coletar e mover arquivos do usuário para jobDir
     const DOC_FIELDS = [
-      "art", "cnpj", "contrato", "cronograma", "identificacao",
-      "estatuto", "sinalizacao", "requerimento", "ocupacao", "anexos", "projeto",
+      "art",
+      "cnpj",
+      "contrato",
+      "cronograma",
+      "identificacao",
+      "estatuto",
+      "sinalizacao",
+      "requerimento",
+      "ocupacao",
+      "anexos",
+      "projeto",
     ];
     const allFiles = [];
     if (req.files) {
@@ -773,12 +893,12 @@ app.post(
       payload[`${field}_paths`] = await mergeFiles(files, field);
     }
 
-    // Injetar documentos fixos
-    const fixosPaths = injectDocumentosFixos(jobDir);
+    // Injetar documentos fixos nas categorias corretas do payload
+    const fixosPaths = injectDocumentosFixos(jobDir, payload);
     if (fixosPaths.length > 0) {
-      // Adicionar documentos fixos como anexos extras que o scrapper deve enviar
-      payload.documentos_fixos_paths = fixosPaths;
-      console.log(`[protocolar] ${fixosPaths.length} documento(s) fixo(s) injetado(s) para job ${jobId}`);
+      console.log(
+        `[protocolar] ${fixosPaths.length} documento(s) fixo(s) injetado(s) para job ${jobId}`,
+      );
     }
 
     // Registrar job
@@ -791,7 +911,9 @@ app.post(
     });
 
     // Retornar imediatamente
-    res.status(202).json({ success: true, jobId, message: `Job ${tipo} iniciado.` });
+    res
+      .status(202)
+      .json({ success: true, jobId, message: `Job ${tipo} iniciado.` });
 
     // Executar scrapper em background
     (async () => {
@@ -803,8 +925,20 @@ app.post(
           ({ step, total, message }) => {
             const logMsg = `[${step}/${total}] ${message}`;
             console.log(`[der:${tipo}] ${logMsg}`);
-            if (job) job.logs.push({ ts: new Date().toISOString(), level: "INFO", source: "VM", message: logMsg });
-            wsBroadcast("protocolar-log", { jobId, ts: new Date().toISOString(), level: "INFO", source: "VM", message: logMsg });
+            if (job)
+              job.logs.push({
+                ts: new Date().toISOString(),
+                level: "INFO",
+                source: "VM",
+                message: logMsg,
+              });
+            wsBroadcast("protocolar-log", {
+              jobId,
+              ts: new Date().toISOString(),
+              level: "INFO",
+              source: "VM",
+              message: logMsg,
+            });
           },
           jobId,
         );
@@ -813,14 +947,20 @@ app.post(
           job.status = result.success ? "success" : "failed";
           job.result = result;
           if (Array.isArray(result.logs)) {
-            result.logs.forEach(l => {
-              job.logs.push({ ts: new Date().toISOString(), level: "INFO", source: "VM", message: l });
+            result.logs.forEach((l) => {
+              job.logs.push({
+                ts: new Date().toISOString(),
+                level: "INFO",
+                source: "VM",
+                message: l,
+              });
             });
           }
         }
 
         wsBroadcast("protocolar-status", {
-          jobId, status: result.success ? "success" : "failed",
+          jobId,
+          status: result.success ? "success" : "failed",
           message: result.message || result.error || "",
         });
       } catch (err) {
@@ -828,9 +968,18 @@ app.post(
         if (job) {
           job.status = "failed";
           job.result = { success: false, error: err.message, logs: [] };
-          job.logs.push({ ts: new Date().toISOString(), level: "ERROR", source: "VM", message: err.message });
+          job.logs.push({
+            ts: new Date().toISOString(),
+            level: "ERROR",
+            source: "VM",
+            message: err.message,
+          });
         }
-        wsBroadcast("protocolar-status", { jobId, status: "failed", message: err.message });
+        wsBroadcast("protocolar-status", {
+          jobId,
+          status: "failed",
+          message: err.message,
+        });
       } finally {
         // Limpeza
         cleanupUploads(anexosPaths);
@@ -854,11 +1003,25 @@ app.get("/api/protocolar/logs/:jobId", (req, res) => {
   if (!job) {
     const logFile = path.join(LOGS_DIR, `${jobId}.log`);
     if (fs.existsSync(logFile)) {
-      const lines = fs.readFileSync(logFile, "utf8").split("\n").filter(Boolean);
-      const logs = lines.slice(offset).map(line => {
+      const lines = fs
+        .readFileSync(logFile, "utf8")
+        .split("\n")
+        .filter(Boolean);
+      const logs = lines.slice(offset).map((line) => {
         const match = line.match(/^\[(.+?)\] \[(.+?)\] (.+)$/);
-        if (match) return { ts: match[1], level: match[2], source: "VM", message: match[3] };
-        return { ts: new Date().toISOString(), level: "INFO", source: "VM", message: line };
+        if (match)
+          return {
+            ts: match[1],
+            level: match[2],
+            source: "VM",
+            message: match[3],
+          };
+        return {
+          ts: new Date().toISOString(),
+          level: "INFO",
+          source: "VM",
+          message: line,
+        };
       });
       return res.json({ jobId, status: "unknown", logs, offset: lines.length });
     }
@@ -900,11 +1063,21 @@ app.post("/api/protocolar/cancel/:jobId", (req, res) => {
   const { jobId } = req.params;
   const job = activeJobs.get(jobId);
   if (!job) return res.status(404).json({ error: "Job não encontrado." });
-  if (job.status !== "running") return res.json({ ok: true, message: "Job já finalizado." });
+  if (job.status !== "running")
+    return res.json({ ok: true, message: "Job já finalizado." });
 
   job.status = "cancelled";
-  job.logs.push({ ts: new Date().toISOString(), level: "WARN", source: "APP", message: "Job cancelado pelo usuário." });
-  wsBroadcast("protocolar-status", { jobId, status: "cancelled", message: "Cancelado pelo usuário." });
+  job.logs.push({
+    ts: new Date().toISOString(),
+    level: "WARN",
+    source: "APP",
+    message: "Job cancelado pelo usuário.",
+  });
+  wsBroadcast("protocolar-status", {
+    jobId,
+    status: "cancelled",
+    message: "Cancelado pelo usuário.",
+  });
 
   res.json({ ok: true, message: "Job marcado como cancelado." });
 });
